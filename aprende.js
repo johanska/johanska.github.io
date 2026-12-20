@@ -27,7 +27,7 @@
      d.hidden=visible===0;
    });
    if(!query)filtering=false;
-   empty.hidden=found>0;result.textContent=query?found+' temas en '+modCount+' módulos.':'';
+   empty.hidden=found>0;result.textContent=query?found+(found===1?' tema en ':' temas en ')+modCount+(modCount===1?' módulo.':' módulos.'):'';
  }
  function reveal(){
    if(!location.hash)return;
