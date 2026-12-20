@@ -1,0 +1,16 @@
+.intro{position:relative}
+#ojo{position:absolute;z-index:3;top:12%;left:49%;width:clamp(72px,7.4vw,102px);transform:translate(-50%,-50%);border-radius:50%}
+canvas.oph{display:block;width:100%;aspect-ratio:1;height:auto}
+#ojo .oph{transition:transform .32s}
+#ojo:is(:hover,:focus-visible) .oph{transform:scale(1.13)}
+#guia{text-align:center;width:min(92%,490px);padding:16px clamp(21px,4vw,38px) 28px}
+#guia .oph{width:min(152px,23vh);margin:auto}
+#cerrarGuia{position:absolute;top:14px;right:14px;justify-content:center;background:var(--mist);border-radius:50%;width:38px;height:38px;font-size:23px}
+#guia small{font-size:.92rem;font-weight:600;color:var(--blue)}
+#actual{font-size:clamp(1.6rem,3vw,2.1rem);margin:13px auto;text-wrap:balance}
+#notaActual{color:#505563;text-wrap:pretty}
+#ampliar{margin:23px auto 16px;display:flex;gap:8px;width:fit-content}
+#guia a{color:var(--blue)}
+@media(max-width:680px){
+#ojo{width:68px;left:11%;top:auto;bottom:calc(min(76.03vw,328px) + 52px);transform:translateX(-50%)}
+}

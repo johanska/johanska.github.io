@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://johanska.github.io/sitemap.xml

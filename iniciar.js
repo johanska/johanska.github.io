@@ -1,0 +1,1 @@
+galeria3D.setup();
