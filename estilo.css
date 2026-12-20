@@ -284,3 +284,7 @@ footer a:first-of-type{margin-right:0}
 /* Navigation with the education section. */
 @media(min-width:851px){header nav{gap:clamp(12px,1.8vw,28px);margin-right:0;white-space:nowrap}header .tools{gap:12px}}
 @media(min-width:851px) and (max-width:1000px){header #menu{display:flex}header nav{display:none;position:absolute;top:100%;left:0;right:0;padding:24px var(--edge);background:white;border-bottom:1px solid var(--line);white-space:normal}header nav.open{display:flex;flex-direction:column;align-items:flex-start}}
+
+/* Personal study navigation */
+header .study-account{flex-shrink:0} header .study-account[aria-current="page"]{color:var(--blue)} header .study-account:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+@media(max-width:420px){header .tools{gap:7px}header .tools>*{width:26px}header .brand{gap:5px}}
