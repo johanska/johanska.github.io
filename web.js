@@ -56,6 +56,12 @@ function desplazar(){
 }
 if($('#rail'))desplazar();
 const nav=$('#nav'),menu=$('#menu'),busca=$('#finder'),query=$('#query');
+// Keep the education route in the shared navigation without changing article content.
+if(nav&&!nav.querySelector('a[href="aprende.html"]')){
+ const a=document.createElement('a');a.href='aprende.html';a.textContent='Aprende conmigo';
+ const before=nav.querySelector('a[href="sobre-mi.html"]');nav.insertBefore(a,before);
+}
+
 function plegar(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
 menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
 nav.addEventListener('click',plegar);

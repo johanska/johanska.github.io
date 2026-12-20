@@ -1,0 +1,3728 @@
+{
+  "version": 1,
+  "titulo": "Aprende conmigo",
+  "disciplinas": [
+    {
+      "id": "matematicas",
+      "titulo": "Matemáticas",
+      "descripcion": "De los números a las estructuras abstractas.",
+      "modulos": [
+        {
+          "id": "matematicas-aritmetica",
+          "titulo": "Aritmética y números",
+          "prerrequisitos": "Ninguno.",
+          "temas": [
+            {
+              "id": "matematicas-aritmetica-numeros-naturales-enteros-y-racionales",
+              "titulo": "Números naturales, enteros y racionales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-aritmetica-operaciones-y-jerarquia",
+              "titulo": "Operaciones y jerarquía",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-aritmetica-fracciones-y-decimales",
+              "titulo": "Fracciones y decimales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-aritmetica-proporcionalidad-y-porcentajes",
+              "titulo": "Proporcionalidad y porcentajes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-aritmetica-potencias-raices-y-notacion-cientifica",
+              "titulo": "Potencias, raíces y notación científica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-aritmetica-divisibilidad-primos-y-congruencias",
+              "titulo": "Divisibilidad, primos y congruencias",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-algebra",
+          "titulo": "Álgebra elemental",
+          "prerrequisitos": "Aritmética.",
+          "temas": [
+            {
+              "id": "matematicas-algebra-expresiones-algebraicas",
+              "titulo": "Expresiones algebraicas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-algebra-polinomios-y-factorizacion",
+              "titulo": "Polinomios y factorización",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-algebra-ecuaciones-de-primer-y-segundo-grado",
+              "titulo": "Ecuaciones de primer y segundo grado",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-algebra-sistemas-de-ecuaciones",
+              "titulo": "Sistemas de ecuaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-algebra-desigualdades-y-valor-absoluto",
+              "titulo": "Desigualdades y valor absoluto",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-algebra-funciones-dominio-y-recorrido",
+              "titulo": "Funciones, dominio y recorrido",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-algebra-exponenciales-y-logaritmos",
+              "titulo": "Exponenciales y logaritmos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-geometria",
+          "titulo": "Geometría euclidiana y trigonometría",
+          "prerrequisitos": "Álgebra elemental.",
+          "temas": [
+            {
+              "id": "matematicas-geometria-puntos-rectas-y-angulos",
+              "titulo": "Puntos, rectas y ángulos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-triangulos-y-semejanza",
+              "titulo": "Triángulos y semejanza",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-teorema-de-pitagoras",
+              "titulo": "Teorema de Pitágoras",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-circunferencia-y-poligonos",
+              "titulo": "Circunferencia y polígonos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-areas-y-volumenes",
+              "titulo": "Áreas y volúmenes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-seno-coseno-y-tangente",
+              "titulo": "Seno, coseno y tangente",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-identidades-trigonometricas",
+              "titulo": "Identidades trigonométricas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-coordenadas-y-geometria-analitica",
+              "titulo": "Coordenadas y geometría analítica",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-logica",
+          "titulo": "Lógica, conjuntos y demostraciones",
+          "prerrequisitos": "Álgebra elemental.",
+          "temas": [
+            {
+              "id": "matematicas-logica-proposiciones-y-conectores",
+              "titulo": "Proposiciones y conectores",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-logica-cuantificadores",
+              "titulo": "Cuantificadores",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-logica-conjuntos-y-relaciones",
+              "titulo": "Conjuntos y relaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-logica-funciones-e-inyecciones",
+              "titulo": "Funciones e inyecciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-logica-prueba-directa-y-contraposicion",
+              "titulo": "Prueba directa y contraposición",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-logica-reduccion-al-absurdo",
+              "titulo": "Reducción al absurdo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-logica-induccion-matematica",
+              "titulo": "Inducción matemática",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-logica-contraejemplos",
+              "titulo": "Contraejemplos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-lineal",
+          "titulo": "Álgebra lineal",
+          "prerrequisitos": "Álgebra, geometría y lógica.",
+          "temas": [
+            {
+              "id": "matematicas-lineal-vectores-y-espacios-vectoriales",
+              "titulo": "Vectores y espacios vectoriales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-lineal-matrices-y-sistemas-lineales",
+              "titulo": "Matrices y sistemas lineales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-lineal-independencia-bases-y-dimension",
+              "titulo": "Independencia, bases y dimensión",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-lineal-transformaciones-lineales",
+              "titulo": "Transformaciones lineales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-lineal-determinantes",
+              "titulo": "Determinantes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-lineal-valores-y-vectores-propios",
+              "titulo": "Valores y vectores propios",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-lineal-producto-interno-y-ortogonalidad",
+              "titulo": "Producto interno y ortogonalidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-lineal-diagonalizacion-y-descomposicion-espectral",
+              "titulo": "Diagonalización y descomposición espectral",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-lineal-espacios-vectoriales-complejos",
+              "titulo": "Espacios vectoriales complejos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-calculo1",
+          "titulo": "Cálculo diferencial e integral",
+          "prerrequisitos": "Álgebra y trigonometría.",
+          "temas": [
+            {
+              "id": "matematicas-calculo1-sucesiones-y-limites",
+              "titulo": "Sucesiones y límites",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo1-continuidad",
+              "titulo": "Continuidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo1-derivadas-y-reglas-de-diferenciacion",
+              "titulo": "Derivadas y reglas de diferenciación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo1-optimizacion-y-aproximacion-lineal",
+              "titulo": "Optimización y aproximación lineal",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo1-teorema-fundamental-del-calculo",
+              "titulo": "Teorema fundamental del cálculo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo1-integrales-definidas-e-indefinidas",
+              "titulo": "Integrales definidas e indefinidas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo1-tecnicas-de-integracion",
+              "titulo": "Técnicas de integración",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo1-series-de-potencias-y-taylor",
+              "titulo": "Series de potencias y Taylor",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-calculo2",
+          "titulo": "Cálculo multivariable y vectorial",
+          "prerrequisitos": "Cálculo de una variable y álgebra lineal.",
+          "temas": [
+            {
+              "id": "matematicas-calculo2-funciones-de-varias-variables",
+              "titulo": "Funciones de varias variables",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo2-derivadas-parciales-y-gradiente",
+              "titulo": "Derivadas parciales y gradiente",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo2-jacobiano-y-hessiano",
+              "titulo": "Jacobiano y Hessiano",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo2-integrales-multiples",
+              "titulo": "Integrales múltiples",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo2-campos-vectoriales",
+              "titulo": "Campos vectoriales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo2-divergencia-y-rotacional",
+              "titulo": "Divergencia y rotacional",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo2-integrales-de-linea-y-superficie",
+              "titulo": "Integrales de línea y superficie",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-calculo2-teoremas-de-green-gauss-y-stokes",
+              "titulo": "Teoremas de Green, Gauss y Stokes",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-probabilidad",
+          "titulo": "Probabilidad y estadística",
+          "prerrequisitos": "Álgebra; cálculo para distribuciones continuas.",
+          "temas": [
+            {
+              "id": "matematicas-probabilidad-espacios-muestrales-y-eventos",
+              "titulo": "Espacios muestrales y eventos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-probabilidad-probabilidad-condicional-y-bayes",
+              "titulo": "Probabilidad condicional y Bayes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-probabilidad-variables-aleatorias",
+              "titulo": "Variables aleatorias",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-probabilidad-esperanza-varianza-y-covarianza",
+              "titulo": "Esperanza, varianza y covarianza",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-probabilidad-distribuciones-discretas-y-continuas",
+              "titulo": "Distribuciones discretas y continuas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-probabilidad-leyes-de-grandes-numeros-y-teorema-central-del-limite",
+              "titulo": "Leyes de grandes números y teorema central del límite",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-probabilidad-estimacion-e-intervalos-de-confianza",
+              "titulo": "Estimación e intervalos de confianza",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-probabilidad-contrastes-de-hipotesis",
+              "titulo": "Contrastes de hipótesis",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-probabilidad-regresion-y-dependencia",
+              "titulo": "Regresión y dependencia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-probabilidad-diseno-experimental-y-reproducibilidad",
+              "titulo": "Diseño experimental y reproducibilidad",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-discreta",
+          "titulo": "Matemáticas discretas y combinatoria",
+          "prerrequisitos": "Lógica y álgebra.",
+          "temas": [
+            {
+              "id": "matematicas-discreta-principios-de-conteo",
+              "titulo": "Principios de conteo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-discreta-combinaciones-y-permutaciones",
+              "titulo": "Combinaciones y permutaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-discreta-relaciones-de-orden-y-reticulos",
+              "titulo": "Relaciones de orden y retículos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-discreta-teoria-de-grafos",
+              "titulo": "Teoría de grafos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-discreta-conectividad-y-caminos",
+              "titulo": "Conectividad y caminos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-discreta-coloraciones-y-teoria-de-ramsey",
+              "titulo": "Coloraciones y teoría de Ramsey",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-discreta-recurrencias-y-funciones-generadoras",
+              "titulo": "Recurrencias y funciones generadoras",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-discreta-optimizacion-combinatoria",
+              "titulo": "Optimización combinatoria",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-ecuaciones",
+          "titulo": "Ecuaciones diferenciales y sistemas dinámicos",
+          "prerrequisitos": "Cálculo multivariable y álgebra lineal.",
+          "temas": [
+            {
+              "id": "matematicas-ecuaciones-ecuaciones-diferenciales-ordinarias",
+              "titulo": "Ecuaciones diferenciales ordinarias",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-ecuaciones-sistemas-de-ecuaciones-diferenciales",
+              "titulo": "Sistemas de ecuaciones diferenciales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-ecuaciones-existencia-y-unicidad",
+              "titulo": "Existencia y unicidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-ecuaciones-estabilidad-y-puntos-fijos",
+              "titulo": "Estabilidad y puntos fijos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-ecuaciones-retratos-de-fase",
+              "titulo": "Retratos de fase",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-ecuaciones-bifurcaciones-y-caos",
+              "titulo": "Bifurcaciones y caos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-ecuaciones-ecuaciones-en-derivadas-parciales",
+              "titulo": "Ecuaciones en derivadas parciales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-ecuaciones-condiciones-iniciales-y-de-contorno",
+              "titulo": "Condiciones iniciales y de contorno",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-ecuaciones-funciones-de-green",
+              "titulo": "Funciones de Green",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-analisis",
+          "titulo": "Análisis real, complejo y medida",
+          "prerrequisitos": "Cálculo, lógica y álgebra lineal.",
+          "temas": [
+            {
+              "id": "matematicas-analisis-completitud-de-los-reales",
+              "titulo": "Completitud de los reales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-analisis-convergencia-puntual-y-uniforme",
+              "titulo": "Convergencia puntual y uniforme",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-analisis-espacios-metricos",
+              "titulo": "Espacios métricos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-analisis-series-y-funciones-analiticas",
+              "titulo": "Series y funciones analíticas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-analisis-integracion-compleja-y-residuos",
+              "titulo": "Integración compleja y residuos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-analisis-medidas-y-funciones-medibles",
+              "titulo": "Medidas y funciones medibles",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-analisis-integral-de-lebesgue",
+              "titulo": "Integral de Lebesgue",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-analisis-teoremas-de-convergencia",
+              "titulo": "Teoremas de convergencia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-analisis-espacios-de-banach-y-hilbert",
+              "titulo": "Espacios de Banach y Hilbert",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-abstracta",
+          "titulo": "Álgebra abstracta y teoría de números",
+          "prerrequisitos": "Lógica y álgebra lineal.",
+          "temas": [
+            {
+              "id": "matematicas-abstracta-grupos-y-subgrupos",
+              "titulo": "Grupos y subgrupos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-abstracta-acciones-de-grupo-y-orbitas",
+              "titulo": "Acciones de grupo y órbitas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-abstracta-anillos-e-ideales",
+              "titulo": "Anillos e ideales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-abstracta-cuerpos-y-extensiones",
+              "titulo": "Cuerpos y extensiones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-abstracta-aritmetica-modular-avanzada",
+              "titulo": "Aritmética modular avanzada",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-abstracta-teoria-de-galois",
+              "titulo": "Teoría de Galois",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-abstracta-numeros-p-adicos",
+              "titulo": "Números p-ádicos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-abstracta-representaciones-de-grupos",
+              "titulo": "Representaciones de grupos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-topologia",
+          "titulo": "Topología",
+          "prerrequisitos": "Análisis real y lógica.",
+          "temas": [
+            {
+              "id": "matematicas-topologia-espacios-topologicos",
+              "titulo": "Espacios topológicos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-topologia-continuidad-topologica",
+              "titulo": "Continuidad topológica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-topologia-conexidad-y-compacidad",
+              "titulo": "Conexidad y compacidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-topologia-topologias-producto-y-cociente",
+              "titulo": "Topologías producto y cociente",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-topologia-homotopia-y-grupo-fundamental",
+              "titulo": "Homotopía y grupo fundamental",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-topologia-homologia-y-cohomologia",
+              "titulo": "Homología y cohomología",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-geometria-diferencial",
+          "titulo": "Geometría diferencial y tensores",
+          "prerrequisitos": "Cálculo multivariable, análisis y topología.",
+          "temas": [
+            {
+              "id": "matematicas-geometria-diferencial-variedades-diferenciables",
+              "titulo": "Variedades diferenciables",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-diferencial-espacios-tangentes-y-cotangentes",
+              "titulo": "Espacios tangentes y cotangentes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-diferencial-tensores-y-formas-diferenciales",
+              "titulo": "Tensores y formas diferenciales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-diferencial-metricas-y-conexiones",
+              "titulo": "Métricas y conexiones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-diferencial-geodesicas",
+              "titulo": "Geodésicas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-diferencial-curvatura-de-riemann-ricci-y-escalar",
+              "titulo": "Curvatura de Riemann, Ricci y escalar",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-diferencial-geometria-riemanniana-y-lorentziana",
+              "titulo": "Geometría riemanniana y lorentziana",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-diferencial-geometria-simplectica",
+              "titulo": "Geometría simpléctica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-geometria-diferencial-geometria-compleja-y-calabiyau",
+              "titulo": "Geometría compleja y Calabi–Yau",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-numerica",
+          "titulo": "Análisis numérico y optimización",
+          "prerrequisitos": "Cálculo, álgebra lineal y programación.",
+          "temas": [
+            {
+              "id": "matematicas-numerica-error-y-estabilidad-numerica",
+              "titulo": "Error y estabilidad numérica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-numerica-interpolacion-y-aproximacion",
+              "titulo": "Interpolación y aproximación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-numerica-cuadratura-numerica",
+              "titulo": "Cuadratura numérica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-numerica-resolucion-numerica-de-ecuaciones",
+              "titulo": "Resolución numérica de ecuaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-numerica-metodos-para-sistemas-lineales",
+              "titulo": "Métodos para sistemas lineales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-numerica-metodos-numericos-para-edo-y-edp",
+              "titulo": "Métodos numéricos para EDO y EDP",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-numerica-optimizacion-convexa-y-no-convexa",
+              "titulo": "Optimización convexa y no convexa",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-numerica-metodos-estocasticos",
+              "titulo": "Métodos estocásticos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "matematicas-avanzada",
+          "titulo": "Rutas avanzadas de matemáticas",
+          "prerrequisitos": "Según la rama: álgebra, análisis y geometría.",
+          "temas": [
+            {
+              "id": "matematicas-avanzada-analisis-funcional-y-teoria-de-operadores",
+              "titulo": "Análisis funcional y teoría de operadores",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-avanzada-teoria-espectral",
+              "titulo": "Teoría espectral",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-avanzada-teoria-de-categorias",
+              "titulo": "Teoría de categorías",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-avanzada-geometria-algebraica",
+              "titulo": "Geometría algebraica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-avanzada-teoria-ergodica",
+              "titulo": "Teoría ergódica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-avanzada-procesos-estocasticos-y-calculo-de-ito",
+              "titulo": "Procesos estocásticos y cálculo de Itô",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-avanzada-distribuciones-y-ecuaciones-debiles",
+              "titulo": "Distribuciones y ecuaciones débiles",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-avanzada-teoria-de-informacion",
+              "titulo": "Teoría de información",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "matematicas-avanzada-fundamentos-y-metamatematica",
+              "titulo": "Fundamentos y metamatemática",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fisica",
+      "titulo": "Física",
+      "descripcion": "Desde el movimiento cotidiano hasta el espacio-tiempo y los sistemas cuánticos.",
+      "modulos": [
+        {
+          "id": "fisica-magnitudes",
+          "titulo": "Magnitudes, medidas y modelos",
+          "prerrequisitos": "Aritmética y álgebra elemental.",
+          "temas": [
+            {
+              "id": "fisica-magnitudes-unidades-del-si",
+              "titulo": "Unidades del SI",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-magnitudes-analisis-dimensional",
+              "titulo": "Análisis dimensional",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-magnitudes-escala-y-orden-de-magnitud",
+              "titulo": "Escala y orden de magnitud",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-magnitudes-vectores-y-componentes",
+              "titulo": "Vectores y componentes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-magnitudes-incertidumbre-experimental",
+              "titulo": "Incertidumbre experimental",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-magnitudes-graficas-de-medidas",
+              "titulo": "Gráficas de medidas",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-cinematica",
+          "titulo": "Cinemática",
+          "prerrequisitos": "Álgebra, geometría y funciones.",
+          "temas": [
+            {
+              "id": "fisica-cinematica-sistemas-de-referencia",
+              "titulo": "Sistemas de referencia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cinematica-posicion-desplazamiento-y-distancia",
+              "titulo": "Posición, desplazamiento y distancia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cinematica-velocidad-media-e-instantanea",
+              "titulo": "Velocidad media e instantánea",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cinematica-aceleracion",
+              "titulo": "Aceleración",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cinematica-movimiento-rectilineo-uniforme",
+              "titulo": "Movimiento rectilíneo uniforme",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cinematica-movimiento-uniformemente-acelerado",
+              "titulo": "Movimiento uniformemente acelerado",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cinematica-caida-libre",
+              "titulo": "Caída libre",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cinematica-movimiento-parabolico",
+              "titulo": "Movimiento parabólico",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cinematica-movimiento-circular",
+              "titulo": "Movimiento circular",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cinematica-graficas-posicion-velocidad-y-aceleracion",
+              "titulo": "Gráficas posición, velocidad y aceleración",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-dinamica",
+          "titulo": "Dinámica",
+          "prerrequisitos": "Cinemática y vectores.",
+          "temas": [
+            {
+              "id": "fisica-dinamica-leyes-de-newton",
+              "titulo": "Leyes de Newton",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-dinamica-diagramas-de-cuerpo-libre",
+              "titulo": "Diagramas de cuerpo libre",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-dinamica-peso-y-fuerza-normal",
+              "titulo": "Peso y fuerza normal",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-dinamica-fuerza-de-tension",
+              "titulo": "Fuerza de tensión",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-dinamica-fuerza-de-rozamiento-estatico-y-cinetico",
+              "titulo": "Fuerza de rozamiento estático y cinético",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-dinamica-planos-inclinados",
+              "titulo": "Planos inclinados",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-dinamica-fuerza-centripeta",
+              "titulo": "Fuerza centrípeta",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-dinamica-elasticidad-y-ley-de-hooke",
+              "titulo": "Elasticidad y ley de Hooke",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-dinamica-sistemas-de-cuerpos",
+              "titulo": "Sistemas de cuerpos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-energia",
+          "titulo": "Trabajo, energía y momento",
+          "prerrequisitos": "Dinámica.",
+          "temas": [
+            {
+              "id": "fisica-energia-trabajo-de-una-fuerza",
+              "titulo": "Trabajo de una fuerza",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-energia-energia-cinetica-y-potencial",
+              "titulo": "Energía cinética y potencial",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-energia-fuerzas-conservativas",
+              "titulo": "Fuerzas conservativas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-energia-teorema-trabajo-energia",
+              "titulo": "Teorema trabajo-energía",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-energia-conservacion-de-energia",
+              "titulo": "Conservación de energía",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-energia-potencia",
+              "titulo": "Potencia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-energia-cantidad-de-movimiento-e-impulso",
+              "titulo": "Cantidad de movimiento e impulso",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-energia-colisiones",
+              "titulo": "Colisiones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-energia-centro-de-masas",
+              "titulo": "Centro de masas",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-rotacion",
+          "titulo": "Rotación y cuerpos rígidos",
+          "prerrequisitos": "Dinámica y energía.",
+          "temas": [
+            {
+              "id": "fisica-rotacion-variables-angulares",
+              "titulo": "Variables angulares",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-rotacion-momento-de-una-fuerza",
+              "titulo": "Momento de una fuerza",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-rotacion-momento-de-inercia",
+              "titulo": "Momento de inercia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-rotacion-momento-angular",
+              "titulo": "Momento angular",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-rotacion-equilibrio-estatico",
+              "titulo": "Equilibrio estático",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-rotacion-rodadura",
+              "titulo": "Rodadura",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-rotacion-conservacion-del-momento-angular",
+              "titulo": "Conservación del momento angular",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-gravitacion",
+          "titulo": "Gravitación clásica",
+          "prerrequisitos": "Dinámica, energía y cálculo.",
+          "temas": [
+            {
+              "id": "fisica-gravitacion-ley-de-gravitacion-universal",
+              "titulo": "Ley de gravitación universal",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-gravitacion-campo-y-potencial-gravitatorio",
+              "titulo": "Campo y potencial gravitatorio",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-gravitacion-orbitas-y-leyes-de-kepler",
+              "titulo": "Órbitas y leyes de Kepler",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-gravitacion-velocidad-de-escape",
+              "titulo": "Velocidad de escape",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-gravitacion-fuerzas-de-marea",
+              "titulo": "Fuerzas de marea",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-fluidos",
+          "titulo": "Mecánica de fluidos",
+          "prerrequisitos": "Dinámica y cálculo.",
+          "temas": [
+            {
+              "id": "fisica-fluidos-densidad-y-presion",
+              "titulo": "Densidad y presión",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-fluidos-hidrostatica",
+              "titulo": "Hidrostática",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-fluidos-principio-de-arquimedes",
+              "titulo": "Principio de Arquímedes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-fluidos-continuidad",
+              "titulo": "Continuidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-fluidos-ecuacion-de-bernoulli",
+              "titulo": "Ecuación de Bernoulli",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-fluidos-viscosidad",
+              "titulo": "Viscosidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-fluidos-flujo-laminar-y-turbulento",
+              "titulo": "Flujo laminar y turbulento",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-fluidos-introduccion-a-navierstokes",
+              "titulo": "Introducción a Navier–Stokes",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-oscilaciones",
+          "titulo": "Oscilaciones, ondas y óptica",
+          "prerrequisitos": "Dinámica, trigonometría y cálculo.",
+          "temas": [
+            {
+              "id": "fisica-oscilaciones-oscilador-armonico",
+              "titulo": "Oscilador armónico",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-oscilaciones-pendulo",
+              "titulo": "Péndulo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-oscilaciones-amortiguamiento-y-resonancia",
+              "titulo": "Amortiguamiento y resonancia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-oscilaciones-amplitud-frecuencia-y-fase",
+              "titulo": "Amplitud, frecuencia y fase",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-oscilaciones-ondas-viajeras-y-estacionarias",
+              "titulo": "Ondas viajeras y estacionarias",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-oscilaciones-interferencia-y-difraccion",
+              "titulo": "Interferencia y difracción",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-oscilaciones-efecto-doppler",
+              "titulo": "Efecto Doppler",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-oscilaciones-reflexion-y-refraccion",
+              "titulo": "Reflexión y refracción",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-oscilaciones-optica-geometrica-y-ondulatoria",
+              "titulo": "Óptica geométrica y ondulatoria",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-termodinamica",
+          "titulo": "Termodinámica",
+          "prerrequisitos": "Energía, cálculo y probabilidad básica.",
+          "temas": [
+            {
+              "id": "fisica-termodinamica-temperatura-y-equilibrio-termico",
+              "titulo": "Temperatura y equilibrio térmico",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-termodinamica-gases-ideales",
+              "titulo": "Gases ideales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-termodinamica-calor-y-trabajo",
+              "titulo": "Calor y trabajo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-termodinamica-primera-ley",
+              "titulo": "Primera ley",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-termodinamica-procesos-termodinamicos",
+              "titulo": "Procesos termodinámicos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-termodinamica-segunda-ley-y-entropia",
+              "titulo": "Segunda ley y entropía",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-termodinamica-desigualdad-de-clausius",
+              "titulo": "Desigualdad de Clausius",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-termodinamica-maquinas-termicas",
+              "titulo": "Máquinas térmicas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-termodinamica-potenciales-termodinamicos",
+              "titulo": "Potenciales termodinámicos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-termodinamica-tercera-ley",
+              "titulo": "Tercera ley",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-estadistica",
+          "titulo": "Mecánica estadística",
+          "prerrequisitos": "Termodinámica y probabilidad.",
+          "temas": [
+            {
+              "id": "fisica-estadistica-microestados-y-macroestados",
+              "titulo": "Microestados y macroestados",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-estadistica-entropia-de-boltzmann",
+              "titulo": "Entropía de Boltzmann",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-estadistica-ensembles",
+              "titulo": "Ensembles",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-estadistica-funcion-de-particion",
+              "titulo": "Función de partición",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-estadistica-distribuciones-de-maxwellboltzmann-bose-y-fermi",
+              "titulo": "Distribuciones de Maxwell–Boltzmann, Bose y Fermi",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-estadistica-fluctuaciones",
+              "titulo": "Fluctuaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-estadistica-transiciones-de-fase",
+              "titulo": "Transiciones de fase",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-electromagnetismo",
+          "titulo": "Electricidad y magnetismo",
+          "prerrequisitos": "Cálculo vectorial y dinámica.",
+          "temas": [
+            {
+              "id": "fisica-electromagnetismo-carga-y-ley-de-coulomb",
+              "titulo": "Carga y ley de Coulomb",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-electromagnetismo-campo-y-potencial-electrico",
+              "titulo": "Campo y potencial eléctrico",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-electromagnetismo-ley-de-gauss",
+              "titulo": "Ley de Gauss",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-electromagnetismo-corriente-resistencia-y-circuitos",
+              "titulo": "Corriente, resistencia y circuitos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-electromagnetismo-campo-magnetico-y-fuerza-de-lorentz",
+              "titulo": "Campo magnético y fuerza de Lorentz",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-electromagnetismo-induccion-de-faraday",
+              "titulo": "Inducción de Faraday",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-electromagnetismo-ecuaciones-de-maxwell",
+              "titulo": "Ecuaciones de Maxwell",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-electromagnetismo-ondas-electromagneticas",
+              "titulo": "Ondas electromagnéticas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-electromagnetismo-energia-electromagnetica",
+              "titulo": "Energía electromagnética",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-lagrangiana",
+          "titulo": "Mecánica lagrangiana y hamiltoniana",
+          "prerrequisitos": "Mecánica clásica, cálculo y ecuaciones diferenciales.",
+          "temas": [
+            {
+              "id": "fisica-lagrangiana-coordenadas-generalizadas",
+              "titulo": "Coordenadas generalizadas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-lagrangiana-principio-de-accion-estacionaria",
+              "titulo": "Principio de acción estacionaria",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-lagrangiana-ecuaciones-de-eulerlagrange",
+              "titulo": "Ecuaciones de Euler–Lagrange",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-lagrangiana-simetrias-y-teorema-de-noether",
+              "titulo": "Simetrías y teorema de Noether",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-lagrangiana-hamiltoniano-y-ecuaciones-de-hamilton",
+              "titulo": "Hamiltoniano y ecuaciones de Hamilton",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-lagrangiana-espacio-de-fases",
+              "titulo": "Espacio de fases",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-lagrangiana-corchetes-de-poisson",
+              "titulo": "Corchetes de Poisson",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-lagrangiana-transformaciones-canonicas",
+              "titulo": "Transformaciones canónicas",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-relatividad-especial",
+          "titulo": "Relatividad especial",
+          "prerrequisitos": "Mecánica clásica, álgebra lineal y cálculo.",
+          "temas": [
+            {
+              "id": "fisica-relatividad-especial-postulados-de-relatividad-especial",
+              "titulo": "Postulados de relatividad especial",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-especial-simultaneidad-y-velocidad-de-la-luz",
+              "titulo": "Simultaneidad y velocidad de la luz",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-especial-transformaciones-de-lorentz",
+              "titulo": "Transformaciones de Lorentz",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-especial-dilatacion-temporal-y-contraccion",
+              "titulo": "Dilatación temporal y contracción",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-especial-espacio-tiempo-de-minkowski",
+              "titulo": "Espacio-tiempo de Minkowski",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-especial-intervalo-y-conos-de-luz",
+              "titulo": "Intervalo y conos de luz",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-especial-diagramas-de-espacio-tiempo",
+              "titulo": "Diagramas de espacio-tiempo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-especial-cuadrivectores-y-energia-momento",
+              "titulo": "Cuadrivectores y energía-momento",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-relatividad-general",
+          "titulo": "Relatividad general",
+          "prerrequisitos": "Relatividad especial y geometría diferencial.",
+          "temas": [
+            {
+              "id": "fisica-relatividad-general-principio-de-equivalencia",
+              "titulo": "Principio de equivalencia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-general-metrica-del-espacio-tiempo",
+              "titulo": "Métrica del espacio-tiempo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-general-geodesicas-y-tiempo-propio",
+              "titulo": "Geodésicas y tiempo propio",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-general-tensor-energia-momento",
+              "titulo": "Tensor energía-momento",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-general-curvatura-de-riemann-y-ricci",
+              "titulo": "Curvatura de Riemann y Ricci",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-general-ecuaciones-de-einstein",
+              "titulo": "Ecuaciones de Einstein",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-general-solucion-de-schwarzschild",
+              "titulo": "Solución de Schwarzschild",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-general-agujeros-negros",
+              "titulo": "Agujeros negros",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-general-ondas-gravitacionales",
+              "titulo": "Ondas gravitacionales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-relatividad-general-problema-de-cauchy-y-causalidad",
+              "titulo": "Problema de Cauchy y causalidad",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-cuantica",
+          "titulo": "Mecánica cuántica",
+          "prerrequisitos": "Álgebra lineal compleja, probabilidad y ecuaciones diferenciales.",
+          "temas": [
+            {
+              "id": "fisica-cuantica-origen-y-postulados",
+              "titulo": "Origen y postulados",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-funcion-de-onda",
+              "titulo": "Función de onda",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-ecuacion-de-schrodinger",
+              "titulo": "Ecuación de Schrödinger",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-observables-y-operadores",
+              "titulo": "Observables y operadores",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-medicion-y-regla-de-born",
+              "titulo": "Medición y regla de Born",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-conmutadores-e-incertidumbre",
+              "titulo": "Conmutadores e incertidumbre",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-pozo-de-potencial-y-oscilador",
+              "titulo": "Pozo de potencial y oscilador",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-espin-y-momento-angular",
+              "titulo": "Espín y momento angular",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-sistemas-compuestos-y-entrelazamiento",
+              "titulo": "Sistemas compuestos y entrelazamiento",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-matriz-densidad",
+              "titulo": "Matriz densidad",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-cuantica-abierta",
+          "titulo": "Sistemas cuánticos abiertos e información",
+          "prerrequisitos": "Mecánica cuántica y probabilidad.",
+          "temas": [
+            {
+              "id": "fisica-cuantica-abierta-canales-cuanticos",
+              "titulo": "Canales cuánticos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-abierta-medidas-povm",
+              "titulo": "Medidas POVM",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-abierta-estados-mixtos-y-traza-parcial",
+              "titulo": "Estados mixtos y traza parcial",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-abierta-decoherencia-y-disipacion",
+              "titulo": "Decoherencia y disipación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-abierta-ecuacion-de-lindblad",
+              "titulo": "Ecuación de Lindblad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-abierta-modelo-de-jaynescummings",
+              "titulo": "Modelo de Jaynes–Cummings",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-abierta-metricas-de-estados-y-fidelidad",
+              "titulo": "Métricas de estados y fidelidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-abierta-circuitos-cuanticos",
+              "titulo": "Circuitos cuánticos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-abierta-estimacion-de-amplitudes",
+              "titulo": "Estimación de amplitudes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-abierta-correccion-de-errores-cuanticos",
+              "titulo": "Corrección de errores cuánticos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-campos",
+          "titulo": "Campos, partículas y materia",
+          "prerrequisitos": "Cuántica, relatividad especial y mecánica lagrangiana.",
+          "temas": [
+            {
+              "id": "fisica-campos-campos-clasicos",
+              "titulo": "Campos clásicos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-campos-cuantizacion-de-campos",
+              "titulo": "Cuantización de campos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-campos-simetrias-gauge",
+              "titulo": "Simetrías gauge",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-campos-interacciones-y-modelo-estandar",
+              "titulo": "Interacciones y modelo estándar",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-campos-materia-condensada",
+              "titulo": "Materia condensada",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-campos-cristales-y-bandas",
+              "titulo": "Cristales y bandas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-campos-superconductividad",
+              "titulo": "Superconductividad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-campos-teoria-cuantica-de-campos",
+              "titulo": "Teoría cuántica de campos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "fisica-cosmologia",
+          "titulo": "Cosmología y gravedad cuántica",
+          "prerrequisitos": "Relatividad general y física cuántica.",
+          "temas": [
+            {
+              "id": "fisica-cosmologia-expansion-del-universo",
+              "titulo": "Expansión del universo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cosmologia-metrica-flrw",
+              "titulo": "Métrica FLRW",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cosmologia-ecuaciones-de-friedmann",
+              "titulo": "Ecuaciones de Friedmann",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cosmologia-radiacion-y-materia",
+              "titulo": "Radiación y materia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cosmologia-historia-termica-del-universo",
+              "titulo": "Historia térmica del universo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cosmologia-materia-y-energia-oscuras",
+              "titulo": "Materia y energía oscuras",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cosmologia-conjuntos-causales-y-pregeometria",
+              "titulo": "Conjuntos causales y pregeometría",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "fisica-cosmologia-problemas-abiertos-de-gravedad-cuantica",
+              "titulo": "Problemas abiertos de gravedad cuántica",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "titulo": "Informática e ingeniería",
+      "descripcion": "Del razonamiento algorítmico al diseño y la verificación de sistemas.",
+      "modulos": [
+        {
+          "id": "informatica-fundamentos",
+          "titulo": "Fundamentos computacionales",
+          "prerrequisitos": "Aritmética y lógica.",
+          "temas": [
+            {
+              "id": "informatica-fundamentos-representacion-binaria",
+              "titulo": "Representación binaria",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-fundamentos-datos-y-unidades-de-informacion",
+              "titulo": "Datos y unidades de información",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-fundamentos-algoritmos-y-pseudocodigo",
+              "titulo": "Algoritmos y pseudocódigo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-fundamentos-arquitectura-de-computadores",
+              "titulo": "Arquitectura de computadores",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-fundamentos-sistemas-operativos",
+              "titulo": "Sistemas operativos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "informatica-programacion",
+          "titulo": "Programación",
+          "prerrequisitos": "Fundamentos computacionales.",
+          "temas": [
+            {
+              "id": "informatica-programacion-variables-y-tipos",
+              "titulo": "Variables y tipos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-programacion-control-de-flujo",
+              "titulo": "Control de flujo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-programacion-funciones-y-modulos",
+              "titulo": "Funciones y módulos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-programacion-estructuras-de-datos",
+              "titulo": "Estructuras de datos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-programacion-excepciones-y-depuracion",
+              "titulo": "Excepciones y depuración",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-programacion-python",
+              "titulo": "Python",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-programacion-pruebas-unitarias",
+              "titulo": "Pruebas unitarias",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "informatica-algoritmos",
+          "titulo": "Algoritmos y complejidad",
+          "prerrequisitos": "Programación y matemática discreta.",
+          "temas": [
+            {
+              "id": "informatica-algoritmos-complejidad-temporal-y-espacial",
+              "titulo": "Complejidad temporal y espacial",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-algoritmos-busqueda-y-ordenacion",
+              "titulo": "Búsqueda y ordenación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-algoritmos-recursion",
+              "titulo": "Recursión",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-algoritmos-grafos-y-recorridos",
+              "titulo": "Grafos y recorridos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-algoritmos-programacion-dinamica",
+              "titulo": "Programación dinámica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-algoritmos-complejidad-computacional",
+              "titulo": "Complejidad computacional",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "informatica-sistemas",
+          "titulo": "Sistemas y redes",
+          "prerrequisitos": "Programación y fundamentos.",
+          "temas": [
+            {
+              "id": "informatica-sistemas-procesos-e-hilos",
+              "titulo": "Procesos e hilos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-sistemas-memoria-y-archivos",
+              "titulo": "Memoria y archivos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-sistemas-concurrencia-y-sincronizacion",
+              "titulo": "Concurrencia y sincronización",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-sistemas-redes-y-protocolos",
+              "titulo": "Redes y protocolos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-sistemas-maquinas-virtuales-y-contenedores",
+              "titulo": "Máquinas virtuales y contenedores",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-sistemas-bases-de-datos",
+              "titulo": "Bases de datos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-sistemas-sistemas-distribuidos",
+              "titulo": "Sistemas distribuidos",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "informatica-ingenieria",
+          "titulo": "Ingeniería y seguridad de software",
+          "prerrequisitos": "Programación y sistemas.",
+          "temas": [
+            {
+              "id": "informatica-ingenieria-git-y-control-de-versiones",
+              "titulo": "Git y control de versiones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ingenieria-diseno-modular",
+              "titulo": "Diseño modular",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ingenieria-interfaces-y-apis",
+              "titulo": "Interfaces y APIs",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ingenieria-especificacion-e-invariantes",
+              "titulo": "Especificación e invariantes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ingenieria-integracion-y-entrega-continuas",
+              "titulo": "Integración y entrega continuas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ingenieria-pruebas-adversariales",
+              "titulo": "Pruebas adversariales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ingenieria-permisos-y-autenticacion",
+              "titulo": "Permisos y autenticación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ingenieria-observabilidad-y-diagnostico",
+              "titulo": "Observabilidad y diagnóstico",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ingenieria-privacidad-y-seguridad",
+              "titulo": "Privacidad y seguridad",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "informatica-formal",
+          "titulo": "Métodos formales",
+          "prerrequisitos": "Lógica, algoritmos y programación.",
+          "temas": [
+            {
+              "id": "informatica-formal-logica-de-hoare",
+              "titulo": "Lógica de Hoare",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-formal-maquinas-de-estados",
+              "titulo": "Máquinas de estados",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-formal-invariantes-y-propiedades-temporales",
+              "titulo": "Invariantes y propiedades temporales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-formal-verificacion-de-modelos",
+              "titulo": "Verificación de modelos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-formal-demostraciones-asistidas-por-ordenador",
+              "titulo": "Demostraciones asistidas por ordenador",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-formal-lean-4",
+              "titulo": "Lean 4",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-formal-reproducibilidad-y-comprobadores",
+              "titulo": "Reproducibilidad y comprobadores",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "informatica-ia",
+          "titulo": "Inteligencia artificial",
+          "prerrequisitos": "Probabilidad, álgebra lineal y programación.",
+          "temas": [
+            {
+              "id": "informatica-ia-aprendizaje-supervisado-y-no-supervisado",
+              "titulo": "Aprendizaje supervisado y no supervisado",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ia-redes-neuronales",
+              "titulo": "Redes neuronales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ia-optimizacion-y-generalizacion",
+              "titulo": "Optimización y generalización",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ia-transformers-y-modelos-de-lenguaje",
+              "titulo": "Transformers y modelos de lenguaje",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ia-aprendizaje-por-refuerzo",
+              "titulo": "Aprendizaje por refuerzo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ia-evaluacion-y-sesgos",
+              "titulo": "Evaluación y sesgos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ia-agentes-herramientas-y-supervision",
+              "titulo": "Agentes, herramientas y supervisión",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "informatica-ia-interpretabilidad-y-seguridad",
+              "titulo": "Interpretabilidad y seguridad",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filosofia",
+      "titulo": "Filosofía",
+      "descripcion": "Preguntas fundamentales sobre la realidad, el conocimiento y la acción.",
+      "modulos": [
+        {
+          "id": "filosofia-razonamiento",
+          "titulo": "Pensamiento y argumentación",
+          "prerrequisitos": "Ninguno.",
+          "temas": [
+            {
+              "id": "filosofia-razonamiento-argumentos-y-premisas",
+              "titulo": "Argumentos y premisas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-razonamiento-validez-y-solidez",
+              "titulo": "Validez y solidez",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-razonamiento-falacias-y-sesgos",
+              "titulo": "Falacias y sesgos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-razonamiento-pensamiento-critico",
+              "titulo": "Pensamiento crítico",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-razonamiento-dialogo-y-desacuerdo-racional",
+              "titulo": "Diálogo y desacuerdo racional",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "filosofia-conocimiento",
+          "titulo": "Epistemología y filosofía de la ciencia",
+          "prerrequisitos": "Razonamiento.",
+          "temas": [
+            {
+              "id": "filosofia-conocimiento-creencia-verdad-y-justificacion",
+              "titulo": "Creencia, verdad y justificación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-conocimiento-escepticismo",
+              "titulo": "Escepticismo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-conocimiento-induccion-y-explicacion",
+              "titulo": "Inducción y explicación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-conocimiento-falsabilidad-y-modelos",
+              "titulo": "Falsabilidad y modelos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-conocimiento-causalidad",
+              "titulo": "Causalidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-conocimiento-limites-de-la-evidencia",
+              "titulo": "Límites de la evidencia",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "filosofia-metafisica",
+          "titulo": "Metafísica y ontología",
+          "prerrequisitos": "Epistemología.",
+          "temas": [
+            {
+              "id": "filosofia-metafisica-existencia-y-propiedades",
+              "titulo": "Existencia y propiedades",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-metafisica-identidad-y-cambio",
+              "titulo": "Identidad y cambio",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-metafisica-tiempo-y-causalidad",
+              "titulo": "Tiempo y causalidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-metafisica-necesidad-y-posibilidad",
+              "titulo": "Necesidad y posibilidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-metafisica-mente-materia-y-conciencia",
+              "titulo": "Mente, materia y conciencia",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "filosofia-etica",
+          "titulo": "Ética y filosofía política",
+          "prerrequisitos": "Razonamiento.",
+          "temas": [
+            {
+              "id": "filosofia-etica-etica-de-la-virtud",
+              "titulo": "Ética de la virtud",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-etica-deontologia-y-consecuencialismo",
+              "titulo": "Deontología y consecuencialismo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-etica-dignidad-y-responsabilidad",
+              "titulo": "Dignidad y responsabilidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-etica-justicia-y-derechos",
+              "titulo": "Justicia y derechos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-etica-libertad-poder-y-legitimidad",
+              "titulo": "Libertad, poder y legitimidad",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "filosofia-tradiciones",
+          "titulo": "Historia de la filosofía y perspectivas contemporáneas",
+          "prerrequisitos": "Razonamiento.",
+          "temas": [
+            {
+              "id": "filosofia-tradiciones-filosofia-antigua",
+              "titulo": "Filosofía antigua",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-tradiciones-filosofia-medieval",
+              "titulo": "Filosofía medieval",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-tradiciones-racionalismo-y-empirismo",
+              "titulo": "Racionalismo y empirismo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-tradiciones-ilustracion-y-filosofia-moderna",
+              "titulo": "Ilustración y filosofía moderna",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-tradiciones-existencialismo-y-fenomenologia",
+              "titulo": "Existencialismo y fenomenología",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-tradiciones-filosofia-analitica",
+              "titulo": "Filosofía analítica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "filosofia-tradiciones-filosofia-de-la-tecnologia",
+              "titulo": "Filosofía de la tecnología",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psicologia",
+      "titulo": "Psicología",
+      "descripcion": "Comprender la conducta, el aprendizaje y los procesos mentales.",
+      "modulos": [
+        {
+          "id": "psicologia-bases",
+          "titulo": "Fundamentos y método",
+          "prerrequisitos": "Ninguno; estadística básica para método.",
+          "temas": [
+            {
+              "id": "psicologia-bases-historia-y-enfoques-de-psicologia",
+              "titulo": "Historia y enfoques de psicología",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-bases-metodos-de-investigacion",
+              "titulo": "Métodos de investigación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-bases-cognicion-y-cerebro",
+              "titulo": "Cognición y cerebro",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-bases-percepcion-y-atencion",
+              "titulo": "Percepción y atención",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-bases-aprendizaje-y-condicionamiento",
+              "titulo": "Aprendizaje y condicionamiento",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "psicologia-cognicion",
+          "titulo": "Psicología cognitiva",
+          "prerrequisitos": "Fundamentos.",
+          "temas": [
+            {
+              "id": "psicologia-cognicion-memoria",
+              "titulo": "Memoria",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-cognicion-lenguaje",
+              "titulo": "Lenguaje",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-cognicion-razonamiento-y-decision",
+              "titulo": "Razonamiento y decisión",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-cognicion-sesgos-cognitivos",
+              "titulo": "Sesgos cognitivos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-cognicion-motivacion-y-emocion",
+              "titulo": "Motivación y emoción",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-cognicion-metacognicion",
+              "titulo": "Metacognición",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "psicologia-desarrollo",
+          "titulo": "Desarrollo y personalidad",
+          "prerrequisitos": "Fundamentos.",
+          "temas": [
+            {
+              "id": "psicologia-desarrollo-desarrollo-cognitivo-y-socioemocional",
+              "titulo": "Desarrollo cognitivo y socioemocional",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-desarrollo-apego",
+              "titulo": "Apego",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-desarrollo-personalidad-y-diferencias-individuales",
+              "titulo": "Personalidad y diferencias individuales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-desarrollo-identidad",
+              "titulo": "Identidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-desarrollo-habitos-y-autorregulacion",
+              "titulo": "Hábitos y autorregulación",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "psicologia-social",
+          "titulo": "Psicología social",
+          "prerrequisitos": "Cognición y desarrollo.",
+          "temas": [
+            {
+              "id": "psicologia-social-influencia-social",
+              "titulo": "Influencia social",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-social-atribucion",
+              "titulo": "Atribución",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-social-grupos-y-normas",
+              "titulo": "Grupos y normas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-social-prejuicios",
+              "titulo": "Prejuicios",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-social-cooperacion-y-conflicto",
+              "titulo": "Cooperación y conflicto",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-social-comportamiento-colectivo",
+              "titulo": "Comportamiento colectivo",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "psicologia-bienestar",
+          "titulo": "Bienestar y evaluación psicológica",
+          "prerrequisitos": "Fundamentos y ética.",
+          "temas": [
+            {
+              "id": "psicologia-bienestar-estres-y-afrontamiento",
+              "titulo": "Estrés y afrontamiento",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-bienestar-salud-mental-y-limites-diagnosticos",
+              "titulo": "Salud mental y límites diagnósticos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-bienestar-evaluacion-psicologica",
+              "titulo": "Evaluación psicológica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-bienestar-intervenciones-basadas-en-evidencia",
+              "titulo": "Intervenciones basadas en evidencia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "psicologia-bienestar-etica-profesional",
+              "titulo": "Ética profesional",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia",
+      "titulo": "Sociología",
+      "descripcion": "Estudio de la sociedad, sus instituciones y sus transformaciones.",
+      "modulos": [
+        {
+          "id": "sociologia-bases",
+          "titulo": "Fundamentos y métodos",
+          "prerrequisitos": "Ninguno.",
+          "temas": [
+            {
+              "id": "sociologia-bases-cultura-y-socializacion",
+              "titulo": "Cultura y socialización",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-bases-estructura-y-accion-social",
+              "titulo": "Estructura y acción social",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-bases-metodos-cualitativos-y-cuantitativos",
+              "titulo": "Métodos cualitativos y cuantitativos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-bases-instituciones-y-normas",
+              "titulo": "Instituciones y normas",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "sociologia-desigualdad",
+          "titulo": "Estratificación y desigualdad",
+          "prerrequisitos": "Fundamentos.",
+          "temas": [
+            {
+              "id": "sociologia-desigualdad-clase-y-movilidad-social",
+              "titulo": "Clase y movilidad social",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-desigualdad-desigualdad-economica",
+              "titulo": "Desigualdad económica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-desigualdad-genero-y-relaciones-sociales",
+              "titulo": "Género y relaciones sociales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-desigualdad-poder-y-conflicto",
+              "titulo": "Poder y conflicto",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "sociologia-instituciones",
+          "titulo": "Instituciones y organización",
+          "prerrequisitos": "Fundamentos.",
+          "temas": [
+            {
+              "id": "sociologia-instituciones-familia",
+              "titulo": "Familia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-instituciones-educacion",
+              "titulo": "Educación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-instituciones-trabajo-y-organizaciones",
+              "titulo": "Trabajo y organizaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-instituciones-estado-y-ciudadania",
+              "titulo": "Estado y ciudadanía",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-instituciones-religion-y-vida-colectiva",
+              "titulo": "Religión y vida colectiva",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "sociologia-cambio",
+          "titulo": "Cambio social y tecnología",
+          "prerrequisitos": "Instituciones.",
+          "temas": [
+            {
+              "id": "sociologia-cambio-urbanizacion-y-migracion",
+              "titulo": "Urbanización y migración",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-cambio-globalizacion",
+              "titulo": "Globalización",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-cambio-movimientos-sociales",
+              "titulo": "Movimientos sociales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-cambio-medios-y-redes-digitales",
+              "titulo": "Medios y redes digitales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "sociologia-cambio-tecnologia-y-transformacion-social",
+              "titulo": "Tecnología y transformación social",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "descripcion": "De las decisiones individuales a la coordinación y la política económica.",
+      "modulos": [
+        {
+          "id": "economia-fundamentos",
+          "titulo": "Fundamentos económicos",
+          "prerrequisitos": "Aritmética y álgebra.",
+          "temas": [
+            {
+              "id": "economia-fundamentos-escasez-y-coste-de-oportunidad",
+              "titulo": "Escasez y coste de oportunidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-fundamentos-incentivos",
+              "titulo": "Incentivos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-fundamentos-ventaja-comparativa",
+              "titulo": "Ventaja comparativa",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-fundamentos-oferta-y-demanda",
+              "titulo": "Oferta y demanda",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-fundamentos-elasticidad",
+              "titulo": "Elasticidad",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "economia-micro",
+          "titulo": "Microeconomía",
+          "prerrequisitos": "Fundamentos económicos.",
+          "temas": [
+            {
+              "id": "economia-micro-preferencias-y-utilidad",
+              "titulo": "Preferencias y utilidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-micro-restriccion-presupuestaria",
+              "titulo": "Restricción presupuestaria",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-micro-produccion-y-costes",
+              "titulo": "Producción y costes",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-micro-competencia-y-monopolio",
+              "titulo": "Competencia y monopolio",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-micro-externalidades-y-bienes-publicos",
+              "titulo": "Externalidades y bienes públicos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-micro-informacion-asimetrica",
+              "titulo": "Información asimétrica",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "economia-macro",
+          "titulo": "Macroeconomía",
+          "prerrequisitos": "Fundamentos, microeconomía y estadística.",
+          "temas": [
+            {
+              "id": "economia-macro-pib-y-contabilidad-nacional",
+              "titulo": "PIB y contabilidad nacional",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-macro-empleo-y-desempleo",
+              "titulo": "Empleo y desempleo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-macro-inflacion",
+              "titulo": "Inflación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-macro-dinero-y-banca",
+              "titulo": "Dinero y banca",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-macro-politica-fiscal-y-monetaria",
+              "titulo": "Política fiscal y monetaria",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-macro-crecimiento-y-ciclos",
+              "titulo": "Crecimiento y ciclos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-macro-economia-abierta",
+              "titulo": "Economía abierta",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "economia-juegos",
+          "titulo": "Teoría de juegos y decisiones",
+          "prerrequisitos": "Microeconomía, probabilidad.",
+          "temas": [
+            {
+              "id": "economia-juegos-estrategias-y-pagos",
+              "titulo": "Estrategias y pagos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-juegos-equilibrio-de-nash",
+              "titulo": "Equilibrio de Nash",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-juegos-juegos-repetidos",
+              "titulo": "Juegos repetidos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-juegos-cooperacion",
+              "titulo": "Cooperación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-juegos-diseno-de-mecanismos",
+              "titulo": "Diseño de mecanismos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-juegos-economia-conductual",
+              "titulo": "Economía conductual",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "economia-finanzas",
+          "titulo": "Finanzas y contabilidad",
+          "prerrequisitos": "Fundamentos y porcentajes.",
+          "temas": [
+            {
+              "id": "economia-finanzas-interes-simple-y-compuesto",
+              "titulo": "Interés simple y compuesto",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-finanzas-valor-presente",
+              "titulo": "Valor presente",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-finanzas-estados-financieros",
+              "titulo": "Estados financieros",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-finanzas-riesgo-y-rentabilidad",
+              "titulo": "Riesgo y rentabilidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-finanzas-diversificacion",
+              "titulo": "Diversificación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-finanzas-valoracion-y-financiacion",
+              "titulo": "Valoración y financiación",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "economia-politica",
+          "titulo": "Economía política y econometría",
+          "prerrequisitos": "Microeconomía, macroeconomía y estadística.",
+          "temas": [
+            {
+              "id": "economia-politica-instituciones-e-incentivos",
+              "titulo": "Instituciones e incentivos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-politica-distribucion-y-desigualdad",
+              "titulo": "Distribución y desigualdad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-politica-regulacion-y-politica-publica",
+              "titulo": "Regulación y política pública",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-politica-comercio-internacional",
+              "titulo": "Comercio internacional",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-politica-regresion-y-causalidad",
+              "titulo": "Regresión y causalidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "economia-politica-evaluacion-de-politicas",
+              "titulo": "Evaluación de políticas",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derecho",
+      "titulo": "Derecho",
+      "descripcion": "Fundamentos jurídicos y razonamiento aplicado.",
+      "modulos": [
+        {
+          "id": "derecho-fundamentos",
+          "titulo": "Introducción al derecho",
+          "prerrequisitos": "Ninguno.",
+          "temas": [
+            {
+              "id": "derecho-fundamentos-normas-y-fuentes-del-derecho",
+              "titulo": "Normas y fuentes del derecho",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-fundamentos-jerarquia-normativa",
+              "titulo": "Jerarquía normativa",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-fundamentos-interpretacion-juridica",
+              "titulo": "Interpretación jurídica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-fundamentos-sujetos-derechos-y-obligaciones",
+              "titulo": "Sujetos, derechos y obligaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-fundamentos-estado-de-derecho",
+              "titulo": "Estado de derecho",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "derecho-constitucional",
+          "titulo": "Derecho constitucional y europeo",
+          "prerrequisitos": "Fundamentos.",
+          "temas": [
+            {
+              "id": "derecho-constitucional-constitucion-y-poderes-del-estado",
+              "titulo": "Constitución y poderes del Estado",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-constitucional-derechos-fundamentales",
+              "titulo": "Derechos fundamentales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-constitucional-organizacion-territorial",
+              "titulo": "Organización territorial",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-constitucional-derecho-de-la-union-europea",
+              "titulo": "Derecho de la Unión Europea",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-constitucional-control-de-constitucionalidad",
+              "titulo": "Control de constitucionalidad",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "derecho-civil",
+          "titulo": "Derecho civil",
+          "prerrequisitos": "Fundamentos.",
+          "temas": [
+            {
+              "id": "derecho-civil-persona-y-capacidad",
+              "titulo": "Persona y capacidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-civil-obligaciones-y-contratos",
+              "titulo": "Obligaciones y contratos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-civil-responsabilidad-civil",
+              "titulo": "Responsabilidad civil",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-civil-propiedad-y-derechos-reales",
+              "titulo": "Propiedad y derechos reales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-civil-familia-y-sucesiones",
+              "titulo": "Familia y sucesiones",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "derecho-penal",
+          "titulo": "Derecho penal",
+          "prerrequisitos": "Fundamentos y constitucional.",
+          "temas": [
+            {
+              "id": "derecho-penal-principio-de-legalidad",
+              "titulo": "Principio de legalidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-penal-teoria-del-delito",
+              "titulo": "Teoría del delito",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-penal-tipicidad-antijuridicidad-y-culpabilidad",
+              "titulo": "Tipicidad, antijuridicidad y culpabilidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-penal-penas-y-garantias",
+              "titulo": "Penas y garantías",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-penal-responsabilidad-penal",
+              "titulo": "Responsabilidad penal",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "derecho-publico",
+          "titulo": "Derecho administrativo, laboral y tributario",
+          "prerrequisitos": "Fundamentos y constitucional.",
+          "temas": [
+            {
+              "id": "derecho-publico-administracion-y-procedimiento",
+              "titulo": "Administración y procedimiento",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-publico-recursos-y-responsabilidad-publica",
+              "titulo": "Recursos y responsabilidad pública",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-publico-contrato-de-trabajo-y-derechos-laborales",
+              "titulo": "Contrato de trabajo y derechos laborales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-publico-seguridad-social",
+              "titulo": "Seguridad social",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-publico-sistema-tributario",
+              "titulo": "Sistema tributario",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "derecho-procesal",
+          "titulo": "Derecho procesal y práctica jurídica",
+          "prerrequisitos": "Fundamentos y ramas sustantivas.",
+          "temas": [
+            {
+              "id": "derecho-procesal-jurisdiccion-y-competencia",
+              "titulo": "Jurisdicción y competencia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-procesal-tutela-judicial-efectiva",
+              "titulo": "Tutela judicial efectiva",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-procesal-prueba-y-carga-de-la-prueba",
+              "titulo": "Prueba y carga de la prueba",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-procesal-proceso-civil-y-penal",
+              "titulo": "Proceso civil y penal",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-procesal-redaccion-y-analisis-juridico",
+              "titulo": "Redacción y análisis jurídico",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "derecho-digital",
+          "titulo": "Derecho, tecnología y sociedad",
+          "prerrequisitos": "Fundamentos y constitucional.",
+          "temas": [
+            {
+              "id": "derecho-digital-proteccion-de-datos",
+              "titulo": "Protección de datos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-digital-propiedad-intelectual-e-industrial",
+              "titulo": "Propiedad intelectual e industrial",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-digital-contratacion-digital",
+              "titulo": "Contratación digital",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-digital-responsabilidad-tecnologica",
+              "titulo": "Responsabilidad tecnológica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-digital-gobernanza-de-inteligencia-artificial",
+              "titulo": "Gobernanza de inteligencia artificial",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quimica",
+      "titulo": "Química",
+      "descripcion": "De la estructura de la materia a sus transformaciones.",
+      "modulos": [
+        {
+          "id": "quimica-materia",
+          "titulo": "Materia y estructura atómica",
+          "prerrequisitos": "Aritmética y magnitudes.",
+          "temas": [
+            {
+              "id": "quimica-materia-atomos-y-elementos",
+              "titulo": "Átomos y elementos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-materia-tabla-periodica",
+              "titulo": "Tabla periódica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-materia-enlaces-quimicos",
+              "titulo": "Enlaces químicos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-materia-moleculas-y-polaridad",
+              "titulo": "Moléculas y polaridad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-materia-estados-de-la-materia",
+              "titulo": "Estados de la materia",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "quimica-reacciones",
+          "titulo": "Reacciones y estequiometría",
+          "prerrequisitos": "Materia y álgebra.",
+          "temas": [
+            {
+              "id": "quimica-reacciones-mol-y-masa-molar",
+              "titulo": "Mol y masa molar",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-reacciones-balance-de-ecuaciones",
+              "titulo": "Balance de ecuaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-reacciones-reactivo-limitante",
+              "titulo": "Reactivo limitante",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-reacciones-disoluciones-y-concentracion",
+              "titulo": "Disoluciones y concentración",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-reacciones-acidos-y-bases",
+              "titulo": "Ácidos y bases",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-reacciones-oxidacion-y-reduccion",
+              "titulo": "Oxidación y reducción",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "quimica-fisicoquimica",
+          "titulo": "Fisicoquímica",
+          "prerrequisitos": "Reacciones, termodinámica y cálculo.",
+          "temas": [
+            {
+              "id": "quimica-fisicoquimica-entalpia-y-energia-libre",
+              "titulo": "Entalpía y energía libre",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-fisicoquimica-equilibrio-quimico",
+              "titulo": "Equilibrio químico",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-fisicoquimica-cinetica-de-reacciones",
+              "titulo": "Cinética de reacciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-fisicoquimica-electroquimica",
+              "titulo": "Electroquímica",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-fisicoquimica-espectroscopia",
+              "titulo": "Espectroscopía",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "quimica-organica",
+          "titulo": "Química orgánica y materiales",
+          "prerrequisitos": "Enlaces y reacciones.",
+          "temas": [
+            {
+              "id": "quimica-organica-estructuras-de-carbono",
+              "titulo": "Estructuras de carbono",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-organica-grupos-funcionales",
+              "titulo": "Grupos funcionales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-organica-isomeria",
+              "titulo": "Isomería",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-organica-mecanismos-de-reaccion",
+              "titulo": "Mecanismos de reacción",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-organica-polimeros-y-materiales",
+              "titulo": "Polímeros y materiales",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "quimica-organica-introduccion-a-bioquimica",
+              "titulo": "Introducción a bioquímica",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biologia",
+      "titulo": "Biología",
+      "descripcion": "Vida, información, organización y evolución.",
+      "modulos": [
+        {
+          "id": "biologia-celular",
+          "titulo": "Biología celular y molecular",
+          "prerrequisitos": "Química básica.",
+          "temas": [
+            {
+              "id": "biologia-celular-celulas-y-membranas",
+              "titulo": "Células y membranas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-celular-biomoleculas",
+              "titulo": "Biomoléculas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-celular-adn-y-arn",
+              "titulo": "ADN y ARN",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-celular-proteinas-y-enzimas",
+              "titulo": "Proteínas y enzimas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-celular-metabolismo",
+              "titulo": "Metabolismo",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-celular-division-celular",
+              "titulo": "División celular",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "biologia-genetica",
+          "titulo": "Genética y evolución",
+          "prerrequisitos": "Biología celular y probabilidad.",
+          "temas": [
+            {
+              "id": "biologia-genetica-herencia-mendeliana",
+              "titulo": "Herencia mendeliana",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-genetica-genetica-molecular",
+              "titulo": "Genética molecular",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-genetica-mutacion-y-recombinacion",
+              "titulo": "Mutación y recombinación",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-genetica-seleccion-natural",
+              "titulo": "Selección natural",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-genetica-genetica-de-poblaciones",
+              "titulo": "Genética de poblaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-genetica-evolucion-y-diversidad",
+              "titulo": "Evolución y diversidad",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "biologia-fisiologia",
+          "titulo": "Fisiología y neurociencia",
+          "prerrequisitos": "Biología celular.",
+          "temas": [
+            {
+              "id": "biologia-fisiologia-homeostasis",
+              "titulo": "Homeostasis",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-fisiologia-sistemas-de-organos",
+              "titulo": "Sistemas de órganos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-fisiologia-sistema-nervioso",
+              "titulo": "Sistema nervioso",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-fisiologia-comunicacion-neuronal",
+              "titulo": "Comunicación neuronal",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-fisiologia-plasticidad",
+              "titulo": "Plasticidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-fisiologia-inmunologia",
+              "titulo": "Inmunología",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "biologia-ecologia",
+          "titulo": "Ecología y sistemas vivos",
+          "prerrequisitos": "Genética y fisiología.",
+          "temas": [
+            {
+              "id": "biologia-ecologia-poblaciones",
+              "titulo": "Poblaciones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-ecologia-ecosistemas",
+              "titulo": "Ecosistemas",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-ecologia-flujos-de-energia",
+              "titulo": "Flujos de energía",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-ecologia-ciclos-biogeoquimicos",
+              "titulo": "Ciclos biogeoquímicos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-ecologia-biodiversidad",
+              "titulo": "Biodiversidad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "biologia-ecologia-redes-e-interdependencia",
+              "titulo": "Redes e interdependencia",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
