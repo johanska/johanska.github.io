@@ -269,3 +269,14 @@ article{width:91%;padding:20px 0}.body{overflow-wrap:anywhere}.formula{font-size
 .showcase{padding-bottom:57px}
 #openModel span{bottom:54px}
 }
+
+/* Scientific reading layout; no additional visual assets. */
+footer .bar{column-gap:clamp(12px,2.2vw,32px);row-gap:12px}
+footer a:first-of-type{margin-right:0}
+.evidence-card{margin:2.2rem 0 0;padding:1.35rem 1.5rem;background:var(--mist);border-radius:16px}
+.evidence-card h2{margin-top:0;font-size:1.25rem}
+.evidence-card dl{display:grid;grid-template-columns:minmax(8rem,1fr) 3fr;gap:.45rem 1rem;margin:0;font-size:.95rem;line-height:1.6}
+.evidence-card dt{font-weight:600}.evidence-card dd{margin:0}
+.referencias li{margin:.5rem 0;line-height:1.55;overflow-wrap:anywhere}
+.formula math{font-size:1em;max-width:100%}
+@media(max-width:600px){.evidence-card{padding:1rem}.evidence-card dl{grid-template-columns:1fr;gap:.2rem}.evidence-card dd{margin-bottom:.55rem}}

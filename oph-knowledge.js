@@ -49,7 +49,7 @@ const OphKnowledge=(()=>{
   autoridad:['ayudar sin vigilar','autoridad sin vigilancia'],
   criterio:['avt','avt omega','revisar una respuesta'],
   frontera:['medir en la frontera','medida de frontera','observable de borde'],
-  carta:['carta del faro','aprende no me sigas'],
+  carta:['carta del faro','criterio y responsabilidad'],
   reetiquetado:['que conserva una permutacion','reetiquetado','fraccion de orden'],
   'sobre-mi':['johan bedoya','autor de catedral','quien creo catedral','sobre mi','biografia'],
   biblioteca:['biblioteca','catalogo de lecturas']
@@ -73,9 +73,9 @@ const OphKnowledge=(()=>{
   refs:{intro:'oph-el-ojo-de-catedral',limits:'oph-quien-decide'}
  },
  'secu-jc':{
-  intro:'SECU–JC estudia una asociación entre coherencia estructural y fidelidad en simulaciones de un sistema cuántico abierto. Compara los instantes seleccionados por una puntuación estructural C con una media de referencia.',
-  results:'El reanálisis agrupado corrigió la interpretación de 240 ejecuciones como independientes. En 20 grupos de condiciones físicas, el ΔF medio fue +0,0014661: aproximadamente 0,15 puntos porcentuales en una escala 0–1. Todos los grupos tuvieron signo positivo en esa muestra.',
-  formula:'ΔF = fidelidad media de los instantes seleccionados − fidelidad media de referencia. Es una diferencia de medias, no una definición operativa de la métrica C.',
+  intro:'SECU–JC estudia una asociación entre una selección por puntuación estructural C y una puntuación de referencia en un sistema cuántico abierto simulado. El preprint histórico requiere una rectificación.',
+  results:'El reanálisis agrupó 240 ejecuciones etiquetadas en 60 bases físicas y 20 bloques de semilla. El incremento medio de puntuación estructural tipo Bloch fue +0,0014661, no fidelidad de Uhlmann; los 20 bloques tuvieron signo positivo. No hay validación externa.',
+  formula:'ΔS = puntuación estructural media de los instantes seleccionados − puntuación estructural media de referencia. Es una diferencia de medias, no una definición operativa de C.',
   limits:'La magnitud observada es pequeña. El signo consistente no establece causalidad ni constituye una réplica independiente. No se afirma que la selección mejore físicamente el sistema.',
   refs:{intro:'oph-que-compare',formula:'oph-que-compare',results:'oph-que-rectifique-en-agosto-de-2026',limits:'oph-como-leer-el-registro-original'}
  },
@@ -89,7 +89,7 @@ const OphKnowledge=(()=>{
  },
  causal:{
   intro:'Reconstrucción causal pregunta qué información geométrica se conserva si solo conocemos qué sucesos preceden a cuáles. La portada muestra una relación finita de 16 sucesos, no una geometría física emergente.',
-  formula:'En el ejemplo de portada, a ≺ b ⇔ uₐ ≤ uᵦ, vₐ ≤ vᵦ y a ≠ b, con u y v enteros de 0 a 3. La profundidad del dibujo sirve únicamente para visualizar.',
+  formula:'En el ejemplo de portada, a ≺ b ⇔ uₐ ≤ u_b, vₐ ≤ v_b y a ≠ b, con u y v enteros de 0 a 3. La profundidad del dibujo sirve únicamente para visualizar.',
   example:'Selecciona el suceso (1,1) del diamante causal: tiene tres anteriores, ocho posteriores y cuatro incomparables. Toca otros sucesos para comprobar cómo cambian los recuentos.',
   limits:'El orden causal no fija por sí solo la escala absoluta: multiplicar las coordenadas (t,x) por c>0 multiplica el intervalo cuadrático por c² y conserva las precedencias. Una muestra finita admite muchas realizaciones.',
   refs:{intro:'oph-que-informacion-conservo',formula:'oph-el-diamante-de-portada',example:'oph-el-diamante-de-portada',limits:'oph-la-escala-que-no-puedo-ver'}
@@ -213,8 +213,8 @@ const OphKnowledge=(()=>{
   if(/^(gracias|muchas gracias|perfecto|genial|vale|ok|bestial)$/.test(t))return out('¡De nada! Podemos continuar con el tema anterior o explorar otro.',[],ctx.topic||null);
   if(/\b(contacto|correo|gmail|email|escribir a johan)\b/.test(t))return out('Puedes escribir al correo científico de Johan Bedoya.',[external.email,entry('sobre-mi')]);
   if(/\b(doi|zenodo|github|publicaciones|articulos publicados|preprint)\b/.test(t))return out('SECU–JC tiene un DOI recogido en el documento: 10.5281/zenodo.18141882. En GitHub encontrarás el perfil de Johan y su publicación seleccionada. No dispongo de una comprobación en tiempo real del estado de los enlaces.',[external.doi,external.github,entry('secu-jc')],'secu-jc');
-  if(ctx.topic==='secu-jc'&&/^(que es c|que significa c|que mide c)$/.test(t))return out('C es la puntuación estructural usada para seleccionar instantes en la simulación. La definición operativa no aparece en esta web. No puedo inferirla a partir de ΔF.',[entry('secu-jc')],'secu-jc');
-  if(/\b(metrica c|puntuacion c|calcular c|definicion de c)\b/.test(t)&&/\b(formula|calculo|calcular|calcula|definicion|define|operativa|codigo)\b/.test(t))return out('La ficha de SECU–JC usa C como puntuación estructural y explica ΔF, la diferencia de fidelidad media. No contiene la definición operativa ni el código de cálculo de C.',[entry('secu-jc')],'secu-jc');
+  if(ctx.topic==='secu-jc'&&/^(que es c|que significa c|que mide c)$/.test(t))return out('C es la puntuación estructural usada para seleccionar instantes en la simulación. La definición operativa no aparece en esta web. No puedo inferirla a partir de ΔS.',[entry('secu-jc')],'secu-jc');
+  if(/\b(metrica c|puntuacion c|calcular c|definicion de c)\b/.test(t)&&/\b(formula|calculo|calcular|calcula|definicion|define|operativa|codigo)\b/.test(t))return out('La ficha de SECU–JC usa C como puntuación estructural y explica ΔS, la diferencia de puntuación estructural media. No contiene la definición operativa ni el código de cálculo de C.',[entry('secu-jc')],'secu-jc');
   if(/\b(figura actual|que figura|que estoy viendo|que es esa figura|que es esto)\b/.test(t)&&ctx.figure)return out(ctx.figure.name+'. '+ctx.figure.note,[entry('geometria')],'geometria','figure');
   if(/\b(figuras|galeria|visualizaciones|animaciones|3d)\b/.test(t)&&!topicMatches(t).length)return out('La portada ofrece ocho visualizaciones. Elige un punto del selector, abre el visor 3D de una figura o toca el diamante causal.',[entry('geometria'),section('diamante','Abrir galería')],'geometria');
   if(/\b(universo electicista|transduccion del vacio)\b/.test(t))return out('Aún no tengo una ficha específica sobre ese trabajo en el catálogo actual. Puedo mostrarte las lecturas relacionadas, pero no debo atribuirle resultados ni reconstruir su código.',[entry('gravedad'),entry('electicismo'),entry('biblioteca')]);
