@@ -94,3 +94,6 @@ if($('#diamante')){
 
 // Personal study space: a navigation link, not an authentication control.
 (()=>{const tools=document.querySelector('header .tools');if(!tools||tools.querySelector('.study-account'))return;const a=document.createElement('a');a.className='study-account';a.href='mi-estudio.html';a.title='Mi espacio de estudio';a.setAttribute('aria-label','Mi espacio de estudio');if(location.pathname.endsWith('/mi-estudio.html'))a.setAttribute('aria-current','page');a.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M4.6 20v-1.6a7.4 7.4 0 0 1 14.8 0V20"/></svg>';tools.insertBefore(a,tools.querySelector('#menu'));})();
+
+// Atlas of knowledge. The link is present throughout the public site.
+(()=>{const n=document.querySelector('header nav');if(!n||n.querySelector('a[href="atlas.html"]'))return;const a=document.createElement('a');a.href='atlas.html';a.textContent='Atlas';if(location.pathname.endsWith('/atlas.html')){a.className='on';a.setAttribute('aria-current','page')}n.insertBefore(a,n.querySelector('a[href="sobre-mi.html"]'));})();

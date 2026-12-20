@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "titulo": "Aprende conmigo",
   "disciplinas": [
     {
@@ -3157,6 +3157,55 @@
             {
               "id": "derecho-fundamentos-estado-de-derecho",
               "titulo": "Estado de derecho",
+              "estado": "pendiente",
+              "leccion": null
+            }
+          ]
+        },
+        {
+          "id": "derecho-romano",
+          "titulo": "Derecho romano",
+          "prerrequisitos": "Introducción al derecho.",
+          "temas": [
+            {
+              "id": "derecho-romano-historia-y-fuentes-del-derecho-romano",
+              "titulo": "Historia y fuentes del derecho romano",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-romano-organizacion-politica-y-juridica-de-roma",
+              "titulo": "Organización política y jurídica de Roma",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-romano-personas-y-familia",
+              "titulo": "Personas y familia",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-romano-cosas-posesion-y-propiedad",
+              "titulo": "Cosas, posesión y propiedad",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-romano-obligaciones-y-contratos",
+              "titulo": "Obligaciones y contratos",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-romano-sucesiones",
+              "titulo": "Sucesiones",
+              "estado": "pendiente",
+              "leccion": null
+            },
+            {
+              "id": "derecho-romano-acciones-y-proceso-romano",
+              "titulo": "Acciones y proceso romano",
               "estado": "pendiente",
               "leccion": null
             }
