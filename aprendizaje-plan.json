@@ -229,8 +229,16 @@
             {
               "id": "matematicas-lineal-independencia-bases-y-dimension",
               "titulo": "Independencia, bases y dimensión",
-              "estado": "pendiente",
-              "leccion": null
+              "estado": "publicada",
+              "leccion": "aprender-bases.html",
+              "etiquetas": [
+                "bases",
+                "dimensión",
+                "independencia lineal",
+                "convenio de Einstein",
+                "notación indicial",
+                "cambio de base"
+              ]
             },
             {
               "id": "matematicas-lineal-transformaciones-lineales",
