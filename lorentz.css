@@ -2,7 +2,7 @@
 .lorentz-lab{margin:28px 0;border:1px solid #dfe5ec;border-radius:22px;overflow:hidden;background:#f7f9fc}
 .lorentz-lab .lorentz-top{padding:21px 23px 10px}.lorentz-lab .lorentz-top h3{margin:0 0 6px;font-size:1.35rem;letter-spacing:-.03em}.lorentz-top p{color:#576473;margin:0;font-size:.94rem}
 .lorentz-scene{position:relative;background:radial-gradient(ellipse at 50% 40%,#fff 24%,#f0f5fc 100%);border-block:1px solid #e4e9f0}
-.lorentz-scene canvas{width:100%;height:auto;aspect-ratio:720/425;display:block;touch-action:pan-y;cursor:grab}.lorentz-scene canvas:active{cursor:grabbing}
+.lorentz-scene canvas{width:100%;height:auto;aspect-ratio:720/465;display:block;touch-action:pan-y;cursor:grab}.lorentz-scene canvas:active{cursor:grabbing}
 .lorentz-fig-note{padding:9px 16px 13px;color:#516173;text-align:center;font-size:.78rem}
 .lorentz-key{display:flex;justify-content:center;flex-wrap:wrap;gap:7px 18px;font-size:.85rem;color:#34465a;padding:12px 10px 0}.lorentz-key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
 .lorentz-controls{padding:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}

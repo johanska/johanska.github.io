@@ -1,7 +1,7 @@
 /* Original geometry and electromagnetic illustrations. No libraries or network. */
 (()=>{
 'use strict';
-const $=s=>document.getElementById(s),fmt=n=>Math.abs(n)<5e-10?'0,000':n.toLocaleString('es-ES',{minimumFractionDigits:3,maximumFractionDigits:3});
+const $=s=>document.getElementById(s),fmt=n=>{const r=Math.round((Math.abs(n)+1e-12)*1000)/1000;return (n<0&&r?'−':'')+r.toFixed(3).replace('.',',')};
 const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),sq=x=>dot(x,x),gain=b=>1/Math.sqrt(1-b*b);
 function boost(b,v){const g=gain(b);return [g*(v[0]-b*v[1]),g*(v[1]-b*v[0]),v[2],v[3]]}
 const norm=v=>v[0]**2-v[1]**2-v[2]**2-v[3]**2;
@@ -28,17 +28,17 @@ function scene(cv,az,el,span,settings={}){
  return {c,width,height,project,curve,point,arrow,axes};
 }
 const range=(n,f)=>Array.from({length:n+1},(_,i)=>f(i/n));
-const event=[1.65,.55,.45,0],tau=Math.sqrt(norm(event)),rad=3.0;
+const event=[1.7,.55,.45,0],tau=Math.sqrt(norm(event)),rad=3.0;
 function drawCone(){
- if(!geom)return;const beta=+$('l-beta').value,g=gain(beta),p=boost(beta,event),s=scene(geom,angle,tilt,8.2,{cy:.51}),{curve,point,arrow,axes}=s;
+ if(!geom)return;const beta=+$('l-beta').value,g=gain(beta),p=boost(beta,event),s=scene(geom,angle,tilt,11,{cy:.55}),{curve,point,arrow,axes}=s;
  // t=0 plane reference grid, then the light cone and one invariant future sheet.
  for(let k=-3;k<=3;k++){curve([[k,-3.15,0],[k,3.15,0]],'#dce5ef',.7);curve([[-3.15,k,0],[3.15,k,0]],'#dce5ef',.7)}
  for(let sign of [-1,1]){
-  for(let r=.5;r<=3.01;r+=.5)curve(range(64,t=>[r*Math.cos(t*2*Math.PI),r*Math.sin(t*2*Math.PI),sign*r]),'#96b7d1aa',.85);
-  for(let j=0;j<20;j++){let t=j*2*Math.PI/20;curve([[0,0,0],[rad*Math.cos(t),rad*Math.sin(t),sign*rad]],'#86a9c5aa',.9)}
+  for(let r=.5;r<=3.01;r+=.5)curve(range(64,t=>[r*Math.cos(t*2*Math.PI),r*Math.sin(t*2*Math.PI),sign*r]),'#6594b9b8',1.0);
+  for(let j=0;j<20;j++){let t=j*2*Math.PI/20;curve([[0,0,0],[rad*Math.cos(t),rad*Math.sin(t),sign*rad]],'#6594b9b8',1.0)}
  }
- for(let r=.25;r<=3.76;r+=.5)curve(range(72,t=>[r*Math.cos(t*2*Math.PI),r*Math.sin(t*2*Math.PI),Math.sqrt(tau*tau+r*r)]),'#04a6aeb5',1);
- for(let j=0;j<22;j++){let a=j*2*Math.PI/22;curve(range(40,t=>{let r=3.77*t;return [r*Math.cos(a),r*Math.sin(a),Math.sqrt(tau*tau+r*r)]}),'#08a5ad95',.9)}
+ for(let r=.25;r<=3.76;r+=.5)curve(range(72,t=>[r*Math.cos(t*2*Math.PI),r*Math.sin(t*2*Math.PI),Math.sqrt(tau*tau+r*r)]),'#028e9dcb',1.2);
+ for(let j=0;j<22;j++){let a=j*2*Math.PI/22;curve(range(40,t=>{let r=3.77*t;return [r*Math.cos(a),r*Math.sin(a),Math.sqrt(tau*tau+r*r)]}),'#02929bb5',1.05)}
  axes(3.2);
  // A 1-parameter trajectory of the same coordinate tuple under boosts.
  curve(range(80,s=>{const b=-.81+1.62*s,w=boost(b,event);return [w[1],w[2],w[0]]}),colors.orbit,2.4);
