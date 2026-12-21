@@ -44,6 +44,10 @@ const research=[
 ['negativos','Lo que no funcionó','filosofia-conocimiento','Resultados negativos y revisión de hipótesis.']]]
 ];
 const conceptual=[
+["fisica-campos-invariancia-lorentz-qed","fisica-lagrangiana-simetrias-y-teorema-de-noether","Las simetrías de la acción conectan la teoría de campos y las leyes de conservación."],
+["fisica-campos-invariancia-lorentz-qed","fisica-campos-simetrias-gauge","QED combina covarianza de Lorentz con una simetría gauge U(1) distinta."],
+["fisica-campos-invariancia-lorentz-qed","fisica-campos-teoria-cuantica-de-campos","La lagrangiana clásica relativista es un punto de partida para la cuantización."],
+["fisica-campos-invariancia-lorentz-qed","matematicas-lineal-independencia-bases-y-dimension","Las contracciones e índices necesitan el lenguaje del álgebra lineal."],
 ["fisica-lagrangiana-simetrias-y-teorema-de-noether","fisica-campos-campos-clasicos","Las simetrías continuas de la acción de un campo producen corrientes conservadas sobre sus soluciones."],
 ["fisica-lagrangiana-simetrias-y-teorema-de-noether","matematicas-lineal-independencia-bases-y-dimension","La notación indicial y las componentes de campos utilizan conocimientos de álgebra lineal."],
 ["fisica-lagrangiana-simetrias-y-teorema-de-noether","fisica-campos-simetrias-gauge","Las simetrías de parámetro constante y las simetrías locales requieren distinguir el primer y el segundo teorema de Noether."],

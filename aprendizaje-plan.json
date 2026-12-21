@@ -1888,6 +1888,12 @@
               "titulo": "Teoría cuántica de campos",
               "estado": "pendiente",
               "leccion": null
+            },
+            {
+              "id": "fisica-campos-invariancia-lorentz-qed",
+              "titulo": "Invariancia de Lorentz en QED",
+              "estado": "publicada",
+              "leccion": "aprender-lorentz-qed.html"
             }
           ]
         },

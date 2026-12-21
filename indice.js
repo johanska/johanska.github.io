@@ -5,3 +5,5 @@ indice.push(["mi-estudio","Mi espacio de estudio","Aprende conmigo","Progreso lo
 indice.push(["atlas","Atlas del conocimiento","Educación e investigación","Mapa tridimensional de materias, temas y trabajos conectados"]);
 
 indice.push(["aprender-noether","Simetrías y teorema de Noether","Educación · Física","Campos clásicos, variación de la acción, corrientes conservadas, energía-momento y laboratorio de ondas"]);
+
+indice.push(["aprender-lorentz-qed","Invariancia de Lorentz en QED","Educación · Física","Cono de luz, espinores de Dirac, lagrangiana electromagnética, campo eléctrico y magnético, invariantes y laboratorios 3D"]);

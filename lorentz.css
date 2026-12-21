@@ -1,0 +1,18 @@
+/* Original interactive figures for the Lorentz lesson. */
+.lorentz-lab{margin:28px 0;border:1px solid #dfe5ec;border-radius:22px;overflow:hidden;background:#f7f9fc}
+.lorentz-lab .lorentz-top{padding:21px 23px 10px}.lorentz-lab .lorentz-top h3{margin:0 0 6px;font-size:1.35rem;letter-spacing:-.03em}.lorentz-top p{color:#576473;margin:0;font-size:.94rem}
+.lorentz-scene{position:relative;background:radial-gradient(ellipse at 50% 40%,#fff 24%,#f0f5fc 100%);border-block:1px solid #e4e9f0}
+.lorentz-scene canvas{width:100%;height:auto;aspect-ratio:720/425;display:block;touch-action:pan-y;cursor:grab}.lorentz-scene canvas:active{cursor:grabbing}
+.lorentz-fig-note{padding:9px 16px 13px;color:#516173;text-align:center;font-size:.78rem}
+.lorentz-key{display:flex;justify-content:center;flex-wrap:wrap;gap:7px 18px;font-size:.85rem;color:#34465a;padding:12px 10px 0}.lorentz-key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.lorentz-controls{padding:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.lorentz-controls .wide{grid-column:1/-1}.lorentz-controls label{font-size:.92rem;font-weight:600;display:flex;justify-content:space-between;gap:8px}.lorentz-controls label output{color:#0069c9;font-variant-numeric:tabular-nums}.lorentz-controls input{width:100%;accent-color:#0071e3;min-height:28px}
+.lorentz-buttons{display:flex;gap:8px;flex-wrap:wrap}.lorentz-buttons button{padding:10px 13px;border:1px solid #d5e0ee;border-radius:21px;background:white;color:#1b5794;font-size:.85rem;cursor:pointer;min-height:40px}.lorentz-buttons button[aria-pressed=true]{background:#e2efff;border-color:#a6c8ef}
+.lorentz-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:0 20px 20px}
+.lorentz-metrics>div{border:1px solid #e1e6ee;border-radius:13px;background:white;padding:13px 10px;min-width:0}.lorentz-metrics small{font-size:.77rem;line-height:1.35;display:block;color:#546476}.lorentz-metrics strong{display:block;color:#1f3a5b;font-size:clamp(.95rem,2vw,1.3rem);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.32;margin-top:8px}.lorentz-metrics .invariant{background:#eaf7ef;border-color:#b9dfc9}.lorentz-metrics .invariant strong{color:#17643d}
+.lorentz-table{overflow-x:auto;margin:20px 0}.lorentz-table table{border-collapse:collapse;width:100%;font-size:.94rem;min-width:390px}.lorentz-table th,.lorentz-table td{text-align:left;padding:10px 12px;border-bottom:1px solid #e0e6ec}.lorentz-table th{color:#315579;background:#eef4fa}.lorentz-table td{font-variant-numeric:tabular-nums}
+.lorentz-status{font-size:.87rem;color:#2d5a45;margin:0!important;padding:0 20px 18px}
+.lorentz-lab .field-grid{display:grid;grid-template-columns:1fr 1fr}.lorentz-lab .field-grid>div{min-width:0}.lorentz-lab .field-grid>div+div{border-left:1px solid #dfe7ef}.lorentz-lab .field-grid canvas{aspect-ratio:1/1}
+.lorentz-lab .field-label{text-align:center;color:#294a70;font-size:.95rem;font-weight:600;padding:13px 0 0}
+.lorentz-hero-note{font-size:.88rem;color:#5d6875}
+@media(max-width:600px){.lorentz-metrics{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 12px 15px}.lorentz-controls{padding:14px;gap:13px;grid-template-columns:1fr}.lorentz-lab .lorentz-top{padding:17px 15px 9px}.lorentz-key{font-size:.75rem;gap:7px 12px}.lorentz-scene canvas{aspect-ratio:1.38}.lorentz-lab .field-grid canvas{aspect-ratio:1/1}.lorentz-metrics .invariant{grid-column:span 2}.lorentz-lab .field-label{font-size:.8rem}.lorentz-fig-note{font-size:.73rem}}
