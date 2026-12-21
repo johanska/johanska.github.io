@@ -44,6 +44,9 @@ const research=[
 ['negativos','Lo que no funcionó','filosofia-conocimiento','Resultados negativos y revisión de hipótesis.']]]
 ];
 const conceptual=[
+["fisica-lagrangiana-simetrias-y-teorema-de-noether","fisica-campos-campos-clasicos","Las simetrías continuas de la acción de un campo producen corrientes conservadas sobre sus soluciones."],
+["fisica-lagrangiana-simetrias-y-teorema-de-noether","matematicas-lineal-independencia-bases-y-dimension","La notación indicial y las componentes de campos utilizan conocimientos de álgebra lineal."],
+["fisica-lagrangiana-simetrias-y-teorema-de-noether","fisica-campos-simetrias-gauge","Las simetrías de parámetro constante y las simetrías locales requieren distinguir el primer y el segundo teorema de Noether."],
 ['matematicas-lineal','fisica-cuantica','Los estados y los operadores se describen mediante álgebra lineal.'],
 ['matematicas-lineal','matematicas-geometria-diferencial','Las bases y los espacios vectoriales sustentan los espacios tangentes y tensores.'],
 ['matematicas-lineal-independencia-bases-y-dimension','matematicas-geometria-diferencial-tensores-y-formas-diferenciales','El cambio de base prepara la notación tensorial.'],

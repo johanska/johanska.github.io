@@ -35,3 +35,21 @@
 .study-dashboard .study-map-card summary:focus-visible{outline-offset:5px;border-radius:4px}
 .study-dashboard .study-map-title h3{min-width:0;overflow-wrap:anywhere}
 @media(max-width:360px){.study-dashboard .study-overview{grid-template-columns:1fr}.study-dashboard .study-ring{max-width:155px}.study-dashboard .study-totals{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.study-dashboard .study-totals>div+div{border:0;padding:0}.study-dashboard .study-totals strong{font-size:1.15rem}.study-dashboard .study-totals small{font-size:.77rem;line-height:1.35}}
+
+/* Maestrías: original enamel emblems, in the existing light theme. */
+.study-dashboard .mastery-section{padding-block:52px 25px}
+.mastery-head{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:24px}
+.mastery-head h2{margin-bottom:8px}.mastery-head p,.mastery-action p{color:var(--study-muted);line-height:1.55;max-width:65ch}
+.mastery-rank{min-width:215px;display:flex;align-items:center;gap:12px;padding:12px 19px;border:1px solid #dfe6ee;border-radius:20px;background:#f7f9fc}
+.mastery-rank strong,.mastery-rank small{display:block}.mastery-rank small{color:var(--study-muted);margin-top:5px}.mastery-rank canvas{width:64px;height:64px}.mastery-rank canvas[hidden]{display:none}
+.mastery-gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.mastery-card{min-width:0;display:grid;justify-items:center;align-content:start;gap:5px;padding:12px 8px 14px;border:1px solid #e3e7ed;border-radius:18px;background:linear-gradient(155deg,#fff,#f5f7fb);text-align:center}
+.mastery-card canvas{width:100%;max-width:135px;height:auto;aspect-ratio:1;filter:saturate(.76);transition:transform .22s}
+.mastery-card:hover canvas{transform:translateY(-3px);filter:saturate(1)}
+.mastery-card strong{font-size:.92rem;line-height:1.3}.mastery-card small{font-size:.75rem;color:#647080}
+.mastery-card.next{border-color:#9cbee6;background:linear-gradient(155deg,#fff,#edf5ff)}.mastery-card.earned{border-color:#d4ad55;background:linear-gradient(155deg,#fff,#fff9e7)}.mastery-card.earned canvas{filter:none}.mastery-card.earned small{color:#806118}
+.mastery-action{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#f5f7fa;border-radius:18px;padding:20px;margin-top:18px}
+.mastery-action button{flex-shrink:0}.mastery-note{font-size:.82rem;margin-top:8px}.mastery-history{padding-left:20px;color:var(--study-muted);font-size:.9rem}.mastery-history:empty{display:none}
+@media(max-width:800px){.mastery-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.mastery-head,.mastery-action{align-items:flex-start;flex-direction:column}.mastery-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.mastery-action button{width:100%}.mastery-rank{min-width:0;width:100%}}
+@media(prefers-reduced-motion:reduce){.mastery-card canvas{transition:none}}

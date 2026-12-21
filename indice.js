@@ -3,3 +3,5 @@ const indice=[["ordenes", "Órdenes sin etiquetas", "Matemáticas", "Si borro lo
 indice.push(["mi-estudio","Mi espacio de estudio","Aprende conmigo","Progreso local, retos y mapa personal del conocimiento"]);
 
 indice.push(["atlas","Atlas del conocimiento","Educación e investigación","Mapa tridimensional de materias, temas y trabajos conectados"]);
+
+indice.push(["aprender-noether","Simetrías y teorema de Noether","Educación · Física","Campos clásicos, variación de la acción, corrientes conservadas, energía-momento y laboratorio de ondas"]);

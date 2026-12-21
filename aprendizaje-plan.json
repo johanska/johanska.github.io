@@ -1551,8 +1551,8 @@
             {
               "id": "fisica-lagrangiana-simetrias-y-teorema-de-noether",
               "titulo": "Simetrías y teorema de Noether",
-              "estado": "pendiente",
-              "leccion": null
+              "estado": "publicada",
+              "leccion": "aprender-noether.html"
             },
             {
               "id": "fisica-lagrangiana-hamiltoniano-y-ecuaciones-de-hamilton",
