@@ -292,3 +292,20 @@ header .study-account{flex-shrink:0} header .study-account[aria-current="page"]{
 /* Atlas navigation and public change log. */
 @media(min-width:1001px) and (max-width:1180px){header #menu{display:flex}header nav{display:none;position:absolute;top:100%;left:0;right:0;padding:24px var(--edge);background:white;border-bottom:1px solid var(--line);white-space:normal}header nav.open{display:flex;flex-direction:column;align-items:flex-start}}
 #novedades{padding:53px 0 58px;background:#fff;border-top:1px solid var(--line)}.news-head{margin-bottom:26px}.news-head h2{margin-bottom:10px}.news-head p{color:var(--gray);line-height:1.55}.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.news-card{display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid var(--line);border-radius:20px;min-width:0;background:#fafbfc;transition:background .18s,border .18s}.news-card:hover{background:#f2f7ff;border-color:#b9d8fa}.news-card>div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:.79rem;color:var(--gray)}.news-card>div span{color:var(--blue)}.news-card h3{margin:0;font-size:clamp(1.35rem,2.1vw,1.8rem);line-height:1.12}.news-card p{color:var(--gray);line-height:1.48}.news-link{color:var(--blue);font-weight:600;margin-top:auto}.news-history{margin-top:22px;border-top:1px solid var(--line)}.news-history ul{padding-left:20px;margin:0 0 14px;font-size:.95rem;line-height:1.6;color:var(--gray)}.news-history li{margin:6px 0}.news-history time{font-weight:600;color:var(--text)}@media(max-width:740px){.news-grid{grid-template-columns:1fr}#novedades{padding:34px 0}.news-card{padding:20px}}
+
+/* One Catedral navigation across reception, divisions, research and study. */
+header.catedral-header .wrap{margin-inline:max(5.5vw, (100vw - 1300px)/2)}
+header.catedral-header .bar{height:68px}
+header.catedral-header .brand{font-size:1.26rem;white-space:nowrap;gap:8px;flex-shrink:0}
+header.catedral-header .brand img{width:34px;height:40px}
+header.catedral-header #nav{gap:clamp(10px,1.15vw,20px);font-size:.87rem;margin-left:auto;margin-right:18px}
+header.catedral-header .tools{gap:11px;flex-shrink:0}
+@media(min-width:1261px){header.catedral-header #nav{display:flex}}
+@media(max-width:1260px){header.catedral-header #menu{display:flex}header.catedral-header #nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;padding:24px max(5.5vw,20px);background:white;border-bottom:1px solid var(--line);white-space:normal;max-height:calc(100dvh - 68px);overflow:auto}header.catedral-header #nav.open{display:flex;flex-direction:column;align-items:flex-start;gap:18px}}
+@media(max-width:680px){header.catedral-header .wrap{margin-inline:4vw}header.catedral-header .bar{height:56px}header.catedral-header .brand{font-size:1.13rem;gap:5px}header.catedral-header .brand img{width:26px;height:31px}header.catedral-header .tools{gap:5px}header.catedral-header .tools>*{width:26px}}
+.section-research .copy h1{font-size:clamp(2.4rem,5.6vw,5.4rem);line-height:1;letter-spacing:-.06em}
+.section-research .section-crumb{font-size:.87rem;color:var(--blue);margin-bottom:20px;display:inline-block}
+.section-research .copy .section-eyebrow{font-size:.84rem;letter-spacing:.04em;font-weight:600;color:var(--blue)}
+.section-research .copy .section-intro{font-size:clamp(1rem,1.5vw,1.15rem);line-height:1.55;max-width:36ch;color:var(--gray)}
+.section-links{display:flex;flex-wrap:wrap;gap:10px 24px;padding-block:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.94rem;color:var(--blue)}
+@media(max-width:680px){.section-links{gap:12px 18px;font-size:.88rem}}

@@ -56,12 +56,21 @@ function desplazar(){
 }
 if($('#rail'))desplazar();
 const nav=$('#nav'),menu=$('#menu'),busca=$('#finder'),query=$('#query');
-// Keep the education route in the shared navigation without changing article content.
-if(nav&&!nav.querySelector('a[href="aprende.html"]')){
- const a=document.createElement('a');a.href='aprende.html';a.textContent='Aprende conmigo';
- const before=nav.querySelector('a[href="sobre-mi.html"]');nav.insertBefore(a,before);
+// One navigation across every Cathedral section, including older articles.
+const route=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'');
+const primary=[["index.html", "Inicio"], ["index.html#divisiones", "Divisiones"], ["investigaciones.html", "Investigaciones"], ["division-engineering.html", "Ingeniería"], ["biblioteca.html", "Biblioteca"], ["aprende.html", "Aprende conmigo"], ["atlas.html", "Atlas"], ["sobre-mi.html", "Sobre mí"]];
+const currentRoute=route==='index'||route==='advanced'?'index.html':route==='sobre-mi'?'sobre-mi.html':route==='biblioteca'?'biblioteca.html':route==='atlas'?'atlas.html':route==='aprende'||route==='mi-estudio'||route.startsWith('aprender-')?'aprende.html':['division-engineering','division-silicon','division-materials','scg','omp','ophanim','desarrollos'].includes(route)?'division-engineering.html':route.startsWith('division-')?'index.html#divisiones':'investigaciones.html';
+if(nav){
+ nav.setAttribute('aria-label','Navegación principal');
+ nav.replaceChildren(...primary.map(([href,label])=>{const a=document.createElement('a');a.href=href;a.textContent=label;if(href===currentRoute){a.className='on';a.setAttribute('aria-current',href.includes('#')?'location':'page')}return a}));
 }
-
+const brand=$('header .brand');if(brand)brand.href='index.html';
+$('header')?.classList.add('catedral-header');
+// Preserve legacy anchors as direct links instead of an intermediate home redirect.
+for(const a of $$('a[href]')){
+ const href=a.getAttribute('href');
+ if(/^(?:index\.html|https:\/\/johanska\.github\.io\/)(?:#(?:diamante|investigaciones|productos|novedades|lectura|nombres|plano|rail|openModel))$/.test(href))a.href='investigaciones.html'+href.slice(href.indexOf('#'));
+}
 function plegar(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
 menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
 nav.addEventListener('click',plegar);
@@ -77,23 +86,13 @@ $('#search').onclick=()=>{plegar();query.value='';resultados();busca.showModal()
 $('#close').onclick=()=>busca.close();query.oninput=resultados;
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape')plegar();
- if(!document.querySelector('dialog[open]')&&(e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#search').click()}
+ if(!document.querySelector('dialog[open]')&&!document.body.classList.contains('oph-chat-open')&&(e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#search').click()}
 });
 if($('#filtro'))$('#filtro').oninput=e=>{
  const links=new Set(filtrar(e.target.value).map(row=>row[0]+'.html'));
  const rows=$$('#catalogo a');rows.forEach(a=>a.hidden=!links.has(a.getAttribute('href')));
  $('#vacio').hidden=rows.some(a=>!a.hidden)
 };
-if($('#diamante')){
- const marcar=()=>{
-  const seccion=['investigaciones','productos'].find(id=>document.getElementById(id).getBoundingClientRect().top<=112);
-  $$('#nav a').forEach((a,i)=>{const actual=seccion?a.hash==='#'+seccion:i===0;a.classList.toggle('on',actual);if(actual)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
- };
- window.addEventListener('scroll',marcar,{passive:true});marcar()
-}
-
 // Personal study space: a navigation link, not an authentication control.
 (()=>{const tools=document.querySelector('header .tools');if(!tools||tools.querySelector('.study-account'))return;const a=document.createElement('a');a.className='study-account';a.href='mi-estudio.html';a.title='Mi espacio de estudio';a.setAttribute('aria-label','Mi espacio de estudio');if(location.pathname.endsWith('/mi-estudio.html'))a.setAttribute('aria-current','page');a.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M4.6 20v-1.6a7.4 7.4 0 0 1 14.8 0V20"/></svg>';tools.insertBefore(a,tools.querySelector('#menu'));})();
 
-// Atlas of knowledge. The link is present throughout the public site.
-(()=>{const n=document.querySelector('header nav');if(!n||n.querySelector('a[href="atlas.html"]'))return;const a=document.createElement('a');a.href='atlas.html';a.textContent='Atlas';if(location.pathname.endsWith('/atlas.html')){a.className='on';a.setAttribute('aria-current','page')}n.insertBefore(a,n.querySelector('a[href="sobre-mi.html"]'));})();

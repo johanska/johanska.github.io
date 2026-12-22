@@ -3,167 +3,97 @@
  const one=s=>document.querySelector(s), many=s=>Array.from(document.querySelectorAll(s));
  const home=one('.vigia'), fly=one('#oph-flight'), dock=one('#oph-dock'), panel=one('#oph-panel');
  const track=one('#oph-track'), input=one('#oph-question'), form=one('#oph-form'), status=one('#oph-status'), chips=one('#oph-chips');
- const page=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'');
+ const route=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'');
+ const page=route==='investigaciones'?'index':route;
+ if(!panel||!track||!form||!input||!dock||!fly)return;
  const initialMessage=track.firstElementChild.cloneNode(true);
  let topic=null,lastAnchor='';
  const reduced=matchMedia('(prefers-reduced-motion: reduce)'), header=one('header'), mobile=()=>new URLSearchParams(location.search).get('modo')==='ligero'||matchMedia('(max-width: 760px), (pointer: coarse)').matches;
  const initial=home?.querySelector('#ojo');
- let state='IDLE', mode='', paused=new URLSearchParams(location.search).get('modo')==='ligero', hidden=false, game=null, plan=null, current=null, area=null, lastScan=0,lastMove=0,lastScroll=0,dirty=true,opener=null;
- let now=performance.now(),nextTrip=now+3200,arrive=now, timer=0,previousFigure=null;
+ let state='IDLE',mode='',paused=new URLSearchParams(location.search).get('modo')==='ligero',hidden=false,opener=null,previousFigure=null;
+ let side='left',positioned=null,placementTimer=0,hopTimer=0,gameTimer=0,dispersing=false;
+ const focusEls=()=>[...panel.querySelectorAll('button:not([disabled]),a[href],input,[tabindex="0"]')].filter(e=>e.getClientRects().length);
+ const openers=()=>many('[aria-controls="oph-panel"]');
  const motionPaused=()=>paused||reduced.matches||hidden;
- const controller={get motionPaused(){return motionPaused()},get state(){return state}};
+ const controller={get motionPaused(){return motionPaused()},get state(){return state},get conversationOpen(){return panelOpen()}};
  window.ophanimLite=controller;
  const change=s=>{state=s;fly.dataset.state=s};
  const mark=(node,on)=>{if(!node)return;node.classList.toggle('oph-dormido',!on);node.inert=!on;node.setAttribute('aria-hidden',String(!on))};
  function show(m){
   if(mode===m)return;
-  const previous=mode;mode=m;mark(home,m==='home');mark(fly,m==='fly');
+  mode=m;mark(home,false);mark(fly,m==='fly');
   dock.hidden=m!=='dock';header?.classList.toggle('oph-docked',m==='dock');
   if(m==='dock')dock.setAttribute('aria-label',hidden?'Mostrar OPHANIM Lite':'Abrir OPHANIM Lite');
   if(m==='none')change('HIDDEN');
-  if(m==='fly'&&previous!==m&&!reduced.matches&&!game){
-   fly.classList.remove('oph-arriving');void fly.offsetWidth;
-   fly.classList.add('oph-arriving');
-  }
  }
  function modal(){return !!one('dialog[open]')}
  function panelOpen(){return !panel.hidden}
- function homeVisible(){
-  if(!home)return false;
-  const r=home.getBoundingClientRect(),head=header.getBoundingClientRect();
-  return r.top>=head.bottom+2&&r.bottom<innerHeight-8&&r.left>=0&&r.right<=document.documentElement.clientWidth
- }
- const selector='header, footer, nav, .copy, .card, .showcase, .experimento, .grafica, article, .semblanza, .rel, .row, .sectionbar, .resto summary, h1, h2, h3, p, a, button, input, textarea, select, summary, label, iframe, canvas, svg, dialog[open]';
- function obstacles(){
-  const arr=[];
-  for(const el of many(selector)){
+ // Only the two edge gutters are eligible. No path or interpolation can cross content.
+ const occupied='header, footer, main .wrap, main .adv-container, main article, main .showcase, main .card, main .adv-card, main figure, main picture, main img, main canvas, main svg, main iframe, main video, main table, main h1, main h2, main h3, main p, main a, main button, main input, main select, main textarea, main label, main summary, main [role="img"], main [role="group"]';
+ function safeSlots(){
+  const viewW=document.documentElement.clientWidth,viewH=innerHeight,w=52,h=76,pad=6;
+  if(mobile()||viewW<1181||viewH<360)return {};
+  const head=header?.getBoundingClientRect().bottom||65;
+  const footer=one('footer')?.getBoundingClientRect(),end=Math.min(viewH-12,footer&&footer.top>head?footer.top-12:viewH-12);
+  if(end-head<h+24)return {};
+  const spots=[.42,.24,.68].map(f=>Math.min(end-h,Math.max(head+14,head+(end-head-h)*f)));
+  const rectangles=[];
+  for(const el of many(occupied)){
    if(el.closest('.vigia,#oph-flight,#oph-dock,#oph-panel,[hidden],dialog:not([open])'))continue;
    if(!el.getClientRects().length)continue;
-   const r=el.getBoundingClientRect();
-   if(r.width<1||r.height<1||r.right<0||r.left>innerWidth||r.bottom<0||r.top>innerHeight)continue;
-   arr.push(r)
+   let r=el.getBoundingClientRect();
+   if(el.classList.contains('adv-container')){const cs=getComputedStyle(el);r={left:r.left+parseFloat(cs.paddingLeft||0),right:r.right-parseFloat(cs.paddingRight||0),top:r.top,bottom:r.bottom,width:r.width,height:r.height}}
+   // Only retain rectangles near the actual outside margins.
+   if(r.bottom<0||r.top>viewH||r.right<0||r.left>viewW||r.width<1||r.height<1)continue;
+   if(r.left>w+2*pad&&r.right<viewW-w-2*pad)continue;
+   rectangles.push(r);
   }
-  return arr
- }
- function bounds(){
-  const r=fly.getBoundingClientRect();
-  const w=r.width||64,h=r.height||90;
-  return OphSpace.region(document.documentElement.clientWidth,innerHeight,header.getBoundingClientRect().bottom+3,w,h,obstacles(),7);
- }
- function position(p){
-  current=p;fly.style.left=p.x.toFixed(2)+'px';fly.style.top=p.y.toFixed(2)+'px'
- }
- function choose(values,from,away=false){
-  if(!values.length)return null;
-  let points=values;
-  if(from){
-   const ds=p=>Math.hypot(p.x-from.x,p.y-from.y);
-   if(away){const far=values.filter(p=>ds(p)>105);if(far.length)points=far}
-   else {const local=values.filter(p=>ds(p)>45&&ds(p)<340);if(local.length)points=local}
-  }
-  return points[Math.floor(Math.random()*points.length)]
- }
- function resetGame(){if(!game)return;game=null;for(const el of [home,fly,dock])el?.classList.remove('oph-flare','oph-rebuild')}
- function resetTrip(){plan=null;nextTrip=now+2200+Math.random()*3000}
- function refresh(){
-  now=performance.now();dirty=false;lastScan=now;
-  if(document.hidden||modal()||one('#nav')?.classList.contains('open')){show('none');plan=null;resetGame();return}
-  if(panelOpen()){show('none');change('CONVERSATION');return}
-  if(hidden||reduced.matches){show(!hidden&&homeVisible()?'home':'dock');change('PAUSED');return}
-  if(game)return;
-  if(homeVisible()){show('home');resetTrip();change(paused?'PAUSED':'OBSERVING');return}
-  if(mobile()){show('dock');change(paused?'PAUSED':'IDLE');return}
-  area=bounds();
-  if(current&&!area.free(current)){current=null;plan=null;show('none')}
-  if(plan&&!area.line(current,plan.path[0]))plan=null;
-  if(!area.points.length){show('dock');change('HIDDEN');return}
-  if(!current){
-   const p=choose(area.points,null,false);position(p);
-   // A previous position may have disappeared while scrolling. Reappear only after validation.
-   if(!area.free(p)){show('dock');return}
-   show('fly');resetTrip();change(paused?'PAUSED':now-lastScroll<850?'FOLLOWING':'OBSERVING');return
-  }
-  show('fly');
-  if(paused){plan=null;change('PAUSED')}
- }
- function walk(){
-  if(!current||!area||motionPaused()||mode!=='fly'||panelOpen()||game)return;
-  if(fly.matches(':hover,:focus-within')||now-lastScroll<180){plan=null;nextTrip=now+1500;change('OBSERVING');return}
-  if(!plan&&now>=nextTrip){
-   const choices=area.points.filter(p=>Math.hypot(p.x-current.x,p.y-current.y)>38);
-   for(let i=0;i<Math.min(14,choices.length);i++){
-    const p=choose(choices,current);const path=area.path(current,p);
-    if(path){plan={path,start:{...current},t:now};change(now-lastScroll<1000?'FOLLOWING':'EXPLORING');break}
+  const slots={};
+  for(const [name,x] of [['left',pad],['right',viewW-w-pad]]){
+   for(const y of spots){
+    if(rectangles.some(r=>x+w+pad>r.left&&x-pad<r.right&&y+h+pad>r.top&&y-pad<r.bottom))continue;
+    slots[name]={x,y};break;
    }
-   if(!plan){resetTrip();change('IDLE')}
   }
-  if(!plan)return;
-  const target=plan.path[0],distance=Math.hypot(target.x-plan.start.x,target.y-plan.start.y),duration=Math.max(850,Math.min(2900,distance*6));
-  const f=Math.min(1,(now-plan.t)/duration),ease=f*f*(3-2*f);
-  const p={x:plan.start.x+(target.x-plan.start.x)*ease,y:plan.start.y+(target.y-plan.start.y)*ease};
-  if(!area.line(current,p)){plan=null;dirty=true;show('none');return}
-  position(p);
-  if(f===1){plan.path.shift();if(plan.path.length){plan.start={...current};plan.t=now}else{resetTrip();change('OBSERVING')}}
+  return slots;
  }
- function stepGame(){
-  if(!game)return;
-  if(modal()||motionPaused()||document.hidden){resetGame();dirty=true;show('none');return}
-  if(game.host===fly){
-   area=bounds();if(!current||!area.free(current)){mark(fly,false);game.host=null;plan=null}
-  }
-  if(now>=game.start+430&&!game.moved){
-   game.moved=true;
-   // All particles remain inside their host. Never travel visibly through occupied content.
-   game.host?.classList.remove('oph-flare');
-   const region=!mobile()?bounds():null;
-   const destination=region?.points?.length?choose(region.points,current||game.origin,true):null;
-   if(destination&&region.free(destination)){
-    position(destination);area=region;show('fly');game.host=fly
-   }else if(homeVisible()){show('home');game.host=home}
-   else{show('dock');game.host=dock}
-   game.host?.classList.add('oph-flare','oph-rebuild');change('RECONSTRUCTING')
-  }
-  if(now>=game.start+1020){
-   game.host?.classList.remove('oph-flare','oph-rebuild');resetGame();resetTrip();change('OBSERVING');
-   // The relocated eye can stay away from its original home until the next scroll.
-   lastScan=now;arrive=now+7000
-  }
+ function position(slot){
+  positioned=slot;fly.style.left=slot.x+'px';fly.style.top=slot.y+'px';
+  // Relocation is a discrete change of edge, not a journey across the page.
+  fly.classList.remove('oph-arriving');void fly.offsetWidth;fly.classList.add('oph-arriving');
  }
- function frame(t){
-  requestAnimationFrame(frame);now=t;
-  if(document.hidden)return;
-  if(game){stepGame();return}
-  if(mobile()&&!dirty&&t-lastScan<1200)return;
-  if((dirty||t-lastScan>(mode==='dock'?650:330))&&t>=arrive){refresh()}
-  if(mode==='fly'&&t>=lastMove+25){lastMove=t;walk()}
+ function stopTimers(){clearTimeout(hopTimer);clearTimeout(placementTimer);hopTimer=placementTimer=0}
+ function resetGame(){clearTimeout(gameTimer);gameTimer=0;dispersing=false;for(const e of [home,fly,dock])e?.classList.remove('oph-flare','oph-rebuild')}
+ function schedule(){clearTimeout(hopTimer);if(!panelOpen()&&!document.hidden&&!motionPaused()&&mode==='fly')hopTimer=setTimeout(()=>{if(fly.matches(':hover,:focus-within')||dispersing){schedule();return}refresh(true)},14000+Math.random()*8000)}
+ function refresh(other=false){
+  if(panelOpen()){show('none');change('CONVERSATION');return}
+  if(document.hidden||modal()||one('#nav')?.classList.contains('open')){show('none');stopTimers();return}
+  if(hidden||mobile()||reduced.matches){show('dock');change('PAUSED');return}
+  const slots=safeSlots();
+  const next=other?(side==='left'?'right':'left'):side;
+  const valid=slots[next]?next:slots[side]?side:slots.left?'left':slots.right?'right':null;
+  if(!valid){show('dock');change(paused?'PAUSED':'OBSERVING');return}
+  const slot=slots[valid];
+  if(mode!=='fly'||!positioned||positioned.x!==slot.x||positioned.y!==slot.y)position(slot);
+  side=valid;show('fly');change(paused?'PAUSED':'OBSERVING');schedule();
  }
  function invalidate(){
-  dirty=true;arrive=0;
-  if(mode==='fly'&&!mobile()){
-   // Scroll/resize can bring a new obstacle into the current rectangle.
-   const region=bounds();area=region;
-   if(!current||!region.free(current)){show('none');current=null;plan=null}
-   else if(plan&&!region.line(current,plan.path[0]))plan=null
-  }
+  if(panelOpen()||document.hidden)return;
+  if(mode==='fly')show('none');
+  clearTimeout(placementTimer);clearTimeout(hopTimer);
+  placementTimer=setTimeout(()=>refresh(),140);
  }
- let scheduled=false;
- function onScroll(){
-  lastScroll=performance.now();
-  if(scheduled)return;scheduled=true;
-  requestAnimationFrame(()=>{scheduled=false;invalidate()})
- }
- document.addEventListener('scroll',onScroll,{passive:true,capture:true});
- window.addEventListener('resize',invalidate,{passive:true});
- window.visualViewport?.addEventListener('resize',invalidate,{passive:true});
+ document.addEventListener('scroll',invalidate,{passive:true,capture:true});
+ window.addEventListener('resize',invalidate,{passive:true});window.visualViewport?.addEventListener('resize',invalidate,{passive:true});
  reduced.addEventListener?.('change',()=>{resetGame();invalidate()});
- document.addEventListener('visibilitychange',()=>{resetGame();invalidate()});
- new MutationObserver(records=>{
-  // Changes that actually alter occupied content; ignore our canvas and per-frame transforms.
-  if(records.some(r=>!r.target.closest?.('#oph-panel,#oph-flight,.vigia,#oph-dock,.showcase,canvas,svg')&&!(r.target===fly)))invalidate()
- }).observe(one('main'),{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','open']});
- if(typeof ResizeObserver==='function')new ResizeObserver(()=>invalidate()).observe(one('main'));
- many('dialog').forEach(el=>{new MutationObserver(invalidate).observe(el,{attributes:true,attributeFilter:['open']})});
- new MutationObserver(invalidate).observe(one('#nav'),{attributes:true,attributeFilter:['class']});
+ document.addEventListener('visibilitychange',()=>{resetGame();stopTimers();if(document.hidden)show('none');else refresh()});
+ if(typeof MutationObserver==='function'){
+  const main=one('main');
+  if(main)new MutationObserver(records=>{if(records.some(r=>!r.target.closest?.('#oph-panel,#oph-flight,.vigia,#oph-dock,canvas,svg,.showcase')))invalidate()}).observe(main,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','open']});
+  many('dialog').forEach(el=>new MutationObserver(invalidate).observe(el,{attributes:true,attributeFilter:['open']}));
+  if(one('#nav'))new MutationObserver(invalidate).observe(one('#nav'),{attributes:true,attributeFilter:['class']});
+ }
+ if(typeof ResizeObserver==='function'&&one('main'))new ResizeObserver(invalidate).observe(one('main'));
  function figure(){
   if(typeof galeria3D==='undefined')return null;
   const i=many('.dot').findIndex(e=>e.getAttribute('aria-pressed')==='true');
@@ -240,11 +170,15 @@
   renderSuggestions(OphConnector.suggest(null));track.scrollTop=0;input.focus({preventScroll:true})
  }
  function open(e){
-  if(modal())return;
-  opener=e?.currentTarget||dock;hidden=false;plan=null;resetGame();previousFigure=figure();
-  const r=opener.getBoundingClientRect();
-  panel.classList.toggle('oph-left',r.left+ r.width/2<innerWidth*.42);
-  panel.hidden=false;show('none');change('CONVERSATION');
+  if(modal()||panelOpen())return;
+  opener=e?.currentTarget||dock;hidden=false;stopTimers();resetGame();previousFigure=figure();
+  panel.classList.remove('oph-left');
+  panel.hidden=false;document.body.classList.add('oph-chat-open');
+  openers().forEach(b=>b.setAttribute('aria-expanded','true'));
+  show('none');change('CONVERSATION');
+  panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');
+  for(const node of [one('header'),one('main'),one('footer')])if(node){node.dataset.ophWasInert=String(node.inert);node.inert=true}
+  document.dispatchEvent(new CustomEvent('catedral:ophanim',{detail:{open:true}}));
   status.textContent='Guía científica · interactiva';
   one('#oph-pause').textContent=paused?'Reanudar paseo':'Pausar paseo';
   one('#oph-play').disabled=motionPaused();
@@ -253,9 +187,13 @@
  }
  function close(focus=true){
   if(!panelOpen())return;
-  panel.hidden=true;arrive=0;dirty=true;refresh();
+  panel.hidden=true;document.body.classList.remove('oph-chat-open');
+  openers().forEach(b=>b.setAttribute('aria-expanded','false'));
+  for(const node of [one('header'),one('main'),one('footer')])if(node&&'ophWasInert' in node.dataset){node.inert=node.dataset.ophWasInert==='true';delete node.dataset.ophWasInert}
+  refresh();
+  document.dispatchEvent(new CustomEvent('catedral:ophanim',{detail:{open:false}}));
   if(focus){
-   const el=mode==='home'?initial:mode==='fly'?one('#oph-travel'):dock;
+   const el=opener?.isConnected&&!opener.closest('[hidden],.oph-dormido')?opener:(mode==='home'?initial:mode==='fly'?one('#oph-travel'):dock);
    el?.focus({preventScroll:true})
   }
  }
@@ -263,20 +201,29 @@
  chips.addEventListener('click',e=>{const btn=e.target.closest('[data-oph-ask]');if(btn){send(btn.dataset.ophAsk)}});
  one('#oph-reset').onclick=resetConversation;
  initial?.addEventListener('click',open);
+ for(const b of many('[data-oph-open]'))b.addEventListener('click',open);
+ openers().forEach(b=>b.setAttribute('aria-expanded','false'));
  one('#oph-travel').addEventListener('click',open);dock.addEventListener('click',open);
  one('#oph-close').onclick=()=>close();
- one('#oph-pause').onclick=()=>{paused=!paused;plan=null;status.textContent=paused?'Guía local · paseo en pausa':'Guía científica · interactiva';one('#oph-pause').textContent=paused?'Reanudar paseo':'Pausar paseo';one('#oph-play').disabled=motionPaused()};
+ one('#oph-pause').onclick=()=>{paused=!paused;stopTimers();status.textContent=paused?'Guía local · paseo en pausa':'Guía científica · interactiva';one('#oph-pause').textContent=paused?'Reanudar paseo':'Pausar paseo';one('#oph-play').disabled=motionPaused()};
  one('#oph-hide').onclick=()=>{hidden=true;close()};
  one('#oph-play').onclick=()=>{
   if(motionPaused())return;
-  close(false);now=performance.now();plan=null;const host=mode==='home'?home:mode==='fly'?fly:dock;
-  const r=host.getBoundingClientRect();game={start:now,host,origin:{x:r.left,y:r.top},moved:false};host.classList.add('oph-flare');change('DISINTEGRATING')
+  close(false);stopTimers();resetGame();dispersing=true;
+  const host=mode==='fly'?fly:dock;host.classList.add('oph-flare');change('DISINTEGRATING');
+  gameTimer=setTimeout(()=>{host.classList.remove('oph-flare');refresh(true);const next=mode==='fly'?fly:dock;next.classList.add('oph-flare','oph-rebuild');change('RECONSTRUCTING');
+   gameTimer=setTimeout(()=>{resetGame();change('OBSERVING');schedule()},650);
+  },440);
  };
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panelOpen()&&!modal()){e.preventDefault();close()}});
- // Hover pauses travel. Normal clicks always open the guide. Play is opt-in.
- for(const el of [home,fly])if(el){
-  el.addEventListener('pointerenter',()=>{plan=null;nextTrip=performance.now()+2400;if(!panelOpen()&&!game)change('OBSERVING')});
-  el.addEventListener('focusin',()=>{plan=null;nextTrip=performance.now()+3000})
- }
- refresh();requestAnimationFrame(frame)
+ document.addEventListener('keydown',e=>{
+  if(!panelOpen()||modal())return;
+  if(e.key==='Escape'){e.preventDefault();close();return}
+  if(e.key==='Tab'){const els=focusEls(),first=els[0],last=els[els.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}}
+ });
+ // The guide waits on an edge; the pupil follows the cursor independently.
+ fly.addEventListener('pointerenter',()=>clearTimeout(hopTimer));
+ fly.addEventListener('pointerleave',schedule);
+ fly.addEventListener('focusin',()=>clearTimeout(hopTimer));
+ fly.addEventListener('focusout',schedule);
+ refresh();
 })();

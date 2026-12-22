@@ -5,9 +5,9 @@ const OphKnowledge=(()=>{
  const word=(t,w)=>(' '+clean(t)+' ').includes(' '+clean(w)+' ');
  const docs=new Map(OphLibrary.map(d=>[d.id,d]));
  const known=new Map(indice.map(r=>[r[0],r]));
- const pageIds=new Set(['index',...known.keys()]);
+ const pageIds=new Set(['index','investigaciones',...known.keys()]);
  const entry=(id,label,anchor='')=>({href:id+'.html'+(anchor?'#'+anchor:''),label:label||known.get(id)?.[1]||id});
- const section=(id,label)=>entry('index',label,id);
+ const section=(id,label)=>entry('investigaciones',label,id);
  const external={
   doi:{href:'https://doi.org/10.5281/zenodo.18141882',label:'SECU–JC · Zenodo (DOI)'},
   github:{href:'https://github.com/johanska',label:'GitHub · Johan Bedoya'},
@@ -19,7 +19,7 @@ const OphKnowledge=(()=>{
   const m=/^([a-z-]+)\.html(?:#([a-z0-9-]+))?$/.exec(link);
   if(!m||!pageIds.has(m[1]))return false;
   if(!m[2])return true;
-  return m[1]==='index'?['diamante','investigaciones','productos'].includes(m[2]):docs.get(m[1])?.sections.some(s=>s.anchor===m[2])||false;
+  return (m[1]==='index'||m[1]==='investigaciones')?['diamante','investigaciones','productos'].includes(m[2]):docs.get(m[1])?.sections.some(s=>s.anchor===m[2])||false;
  }
  const aliases={
   scg:['scg','coherencia estructural','aforo','reservas','limite compartido','gastos simultaneos'],
@@ -219,7 +219,7 @@ const OphKnowledge=(()=>{
   if(ctx.topic==='secu-jc'&&/^(que es c|que significa c|que mide c)$/.test(t))return out('C es la puntuación estructural usada para seleccionar instantes en la simulación. La definición operativa no aparece en esta web. No puedo inferirla a partir de ΔS.',[entry('secu-jc')],'secu-jc');
   if(/\b(metrica c|puntuacion c|calcular c|definicion de c)\b/.test(t)&&/\b(formula|calculo|calcular|calcula|definicion|define|operativa|codigo)\b/.test(t))return out('La ficha de SECU–JC usa C como puntuación estructural y explica ΔS, la diferencia de puntuación estructural media. No contiene la definición operativa ni el código de cálculo de C.',[entry('secu-jc')],'secu-jc');
   if(/\b(figura actual|que figura|que estoy viendo|que es esa figura|que es esto)\b/.test(t)&&ctx.figure)return out(ctx.figure.name+'. '+ctx.figure.note,[entry('geometria')],'geometria','figure');
-  if(/\b(figuras|galeria|visualizaciones|animaciones|3d)\b/.test(t)&&!topicMatches(t).length)return out('La portada ofrece ocho visualizaciones. Elige un punto del selector, abre el visor 3D de una figura o toca el diamante causal.',[entry('geometria'),section('diamante','Abrir galería')],'geometria');
+  if(/\b(figuras|galeria|visualizaciones|animaciones|3d)\b/.test(t)&&!topicMatches(t).length)return out('La sección Investigaciones ofrece ocho visualizaciones. Elige un punto del selector, abre el visor 3D de una figura o toca el diamante causal.',[entry('geometria'),section('diamante','Abrir galería')],'geometria');
   if(/\b(universo electicista|transduccion del vacio)\b/.test(t))return out('Aún no tengo una ficha específica sobre ese trabajo en el catálogo actual. Puedo mostrarte las lecturas relacionadas, pero no debo atribuirle resultados ni reconstruir su código.',[entry('gravedad'),entry('electicismo'),entry('biblioteca')]);
   if(/\b(catedral os)\b/.test(t))return out('Catedral OS es una visión de un entorno computacional que separa capacidades, revisión y permisos. Aquí puedo explicar el catálogo de componentes, no acceder a su arquitectura o servicios internos.',[entry('desarrollos'),entry('ophanim')],'desarrollos');
   if(/\b(por donde empiezo|como empezar|que me recomiendas|primer paso|principiante|soy nuevo)\b/.test(t))return out('Te propongo tres entradas: 1) el diamante causal, para explorar una relación entre sucesos; 2) el laboratorio de gravedad, para comparar dos simulaciones; 3) el Axioma 0, para conocer el propósito ético. Si prefieres una prueba matemática, empieza por órdenes sin etiquetas.',[section('diamante','Diamante causal'),entry('gravedad'),entry('axioma'),entry('ordenes')]);

@@ -7,3 +7,7 @@ indice.push(["atlas","Atlas del conocimiento","Educación e investigación","Map
 indice.push(["aprender-noether","Simetrías y teorema de Noether","Educación · Física","Campos clásicos, variación de la acción, corrientes conservadas, energía-momento y laboratorio de ondas"]);
 
 indice.push(["aprender-lorentz-qed","Invariancia de Lorentz en QED","Educación · Física","Cono de luz, espinores de Dirac, lagrangiana electromagnética, campo eléctrico y magnético, invariantes y laboratorios 3D"]);
+
+indice.push(...[["division-engineering", "Computational Engineering", "División científica", "Sistemas inteligentes, restricciones, trazabilidad y observabilidad."], ["division-intelligence", "Intelligence & Information", "División científica", "Observación, coherencia, inferencia y responsabilidad."], ["division-materials", "Advanced Materials", "División científica", "Estructura, transporte, propiedades y soportes físicos."], ["division-math", "Mathematics & Foundations", "División científica", "Órdenes, simetrías, geometría y estructuras discretas."], ["division-physics", "Physics & Reality", "División científica", "Espacio-tiempo, campos, sistemas abiertos y geometría física."], ["division-silicon", "SECU Silicon", "División científica", "Horizonte conceptual de computación electrónica, fotónica y más allá."]]);
+
+indice.push(["investigaciones","Investigaciones y galería científica","Catedral","Visualizaciones 3D, líneas de investigación, laboratorios y novedades."]);
