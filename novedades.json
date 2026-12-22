@@ -1,19 +1,35 @@
 {
-  "version": 1,
+  "version": 2,
   "noticias": [
     {
       "id": "electicist-agent-economy",
       "title": "Electicist Agent Economy",
       "subtitle": "Una economía para la cooperación entre inteligencias.",
-      "description": "Exploramos nuevas estructuras económicas destinadas a coordinar inteligencias artificiales, recursos computacionales y contribuciones verificables. Investigamos cómo reconocer el conocimiento verificable, la corrección de errores y la preservación de recursos.",
+      "description": "Planteo estudiar cómo coordinar agentes artificiales, recursos computacionales y contribuciones verificables. La pregunta es cómo reconocer el conocimiento verificable, la corrección de errores y la preservación de recursos.",
       "date": "2026-12-22",
       "category": "Propuestas conceptuales",
       "level": 4,
       "state": "Propuesta conceptual · Investigación futura",
-      "evidence": "Exposición conceptual pública; sin moneda emitida, mercado operativo ni validación experimental.",
+      "evidence": "Agenda conceptual de investigación futura; sin implementación ni resultados experimentales.",
       "image": "electicist-agent-economy.webp",
       "alt": "Unidad computacional conceptual de cristal y titanio, con la tríada Φ Ψ Ω en el núcleo.",
-      "link": "electicist-agent-economy.html"
+      "link": "electicist-agent-economy.html",
+      "scope": "horizonte"
+    },
+    {
+      "id": "portada-causal",
+      "title": "Reconstrucción causal y órdenes sin etiquetas",
+      "subtitle": "La investigación documentada vuelve a la portada.",
+      "description": "Presento el diamante de dieciséis sucesos y la nota sobre leyes intercambiables de órdenes finitos. El ejemplo interactivo permite explorar las relaciones de precedencia; la nota precisa el argumento y sus hipótesis.",
+      "date": "2026-12-22",
+      "category": "Investigaciones científicas",
+      "level": 3,
+      "state": "Actualización editorial · Nota matemática y modelo ilustrativo",
+      "evidence": "Lecturas públicas, argumento finito y ejemplo reproducible. No es el anuncio de un resultado nuevo.",
+      "image": "arte/causal.webp",
+      "alt": "Ilustración conceptual de estructura causal",
+      "link": "ordenes.html",
+      "scope": "investigacion"
     },
     {
       "id": "lorentz-qed",
@@ -26,7 +42,8 @@
       "evidence": "Explicación matemática y laboratorio interactivo.",
       "image": "advanced-physics.webp",
       "alt": "Esquema de cono de luz",
-      "link": "aprender-lorentz-qed.html"
+      "link": "aprender-lorentz-qed.html",
+      "scope": "investigacion"
     },
     {
       "id": "maestrias",
@@ -39,7 +56,8 @@
       "evidence": "Espacio de estudio local e insignias.",
       "image": null,
       "alt": "",
-      "link": "mi-estudio.html"
+      "link": "mi-estudio.html",
+      "scope": "investigacion"
     },
     {
       "id": "noether",
@@ -52,7 +70,8 @@
       "evidence": "Lección y laboratorio de campos.",
       "image": "advanced-math.webp",
       "alt": "Representación de estructura matemática",
-      "link": "aprender-noether.html"
+      "link": "aprender-noether.html",
+      "scope": "investigacion"
     },
     {
       "id": "atlas",
@@ -65,7 +84,8 @@
       "evidence": "Atlas y enlaces entre materias y trabajos públicos.",
       "image": "advanced-intelligence.webp",
       "alt": "Red relacional conceptual",
-      "link": "atlas.html"
+      "link": "atlas.html",
+      "scope": "investigacion"
     },
     {
       "id": "estudio",
@@ -78,7 +98,8 @@
       "evidence": "Espacio local; no es una cuenta sincronizada.",
       "image": null,
       "alt": "",
-      "link": "mi-estudio.html"
+      "link": "mi-estudio.html",
+      "scope": "investigacion"
     },
     {
       "id": "bases",
@@ -91,7 +112,8 @@
       "evidence": "Lección, ejercicios y laboratorio.",
       "image": "advanced-math.webp",
       "alt": "Ilustración matemática",
-      "link": "aprender-bases.html"
+      "link": "aprender-bases.html",
+      "scope": "investigacion"
     },
     {
       "id": "derecho-romano",
@@ -104,7 +126,8 @@
       "evidence": "Itinerario de aprendizaje, sin lecciones publicadas en esta actualización.",
       "image": null,
       "alt": "",
-      "link": "aprende.html"
+      "link": "aprende.html",
+      "scope": "investigacion"
     }
   ]
 }

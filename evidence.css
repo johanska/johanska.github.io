@@ -63,3 +63,17 @@
 .evidence-hero .copy p.adv-wordmark{font-size:.77rem;line-height:1.55;letter-spacing:.13em;color:#41607d;font-weight:700;margin-bottom:20px}
 .evidence-hero .copy p.evidence-mini{color:#46637d;font-size:.82rem;line-height:1.45;letter-spacing:0;font-weight:600;margin:12px 0 18px}
 .evidence-step-tech>span:first-of-type{color:#45667f;font-size:.8rem;font-weight:650}
+/* Scoped portal: scientific contents and future concepts have distinct views. */
+.scoped-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery-context{display:block;color:#546879;font-size:.74rem;line-height:1.35;text-align:center;margin-top:3px}
+.en-news-secondary{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:22px}
+.en-news-secondary a,.en-references a{color:#075ebc;text-decoration:underline;text-underline-offset:3px}
+.en-archive-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.en-archive-tabs a{padding:10px 16px;border:1px solid #dfe7ef;border-radius:22px;font-size:.9rem;font-weight:650;color:#315b7e}
+.en-archive-tabs a[aria-current=page]{background:#075ebc;color:#fff;border-color:#075ebc}
+.en-references{padding-left:1.35em;margin:18px 0 25px}.en-references li{margin:0 0 14px}
+.adv-timeline time{display:block;font-size:.82rem;color:#315b7e;font-weight:650;margin-bottom:8px}
+.adv-timeline a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+details.adv-note summary{cursor:pointer;font-weight:650}
+details.adv-note p{margin-top:10px}
+@media(max-width:600px){.scoped-grid{grid-template-columns:1fr}}
