@@ -59,7 +59,7 @@ const nav=$('#nav'),menu=$('#menu'),busca=$('#finder'),query=$('#query');
 // One navigation across every Cathedral section, including older articles.
 const route=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'');
 const primary=[["index.html", "Inicio"], ["index.html#divisiones", "Divisiones"], ["investigaciones.html", "Investigaciones"], ["division-engineering.html", "Ingeniería"], ["biblioteca.html", "Biblioteca"], ["aprende.html", "Aprende conmigo"], ["atlas.html", "Atlas"], ["sobre-mi.html", "Sobre mí"]];
-const currentRoute=route==='index'||route==='advanced'?'index.html':route==='sobre-mi'?'sobre-mi.html':route==='biblioteca'?'biblioteca.html':route==='atlas'?'atlas.html':route==='aprende'||route==='mi-estudio'||route.startsWith('aprender-')?'aprende.html':['division-engineering','division-silicon','division-materials','scg','omp','ophanim','desarrollos'].includes(route)?'division-engineering.html':route.startsWith('division-')?'index.html#divisiones':'investigaciones.html';
+const currentRoute=route==='index'?'index.html':route==='sobre-mi'?'sobre-mi.html':route==='biblioteca'?'biblioteca.html':route==='atlas'?'atlas.html':route==='aprende'||route==='mi-estudio'||route.startsWith('aprender-')?'aprende.html':['division-engineering','division-silicon','division-materials','scg','omp','ophanim','desarrollos'].includes(route)?'division-engineering.html':(route==='advanced'||route==='electicist-agent-economy'||route.startsWith('division-'))?'index.html#divisiones':'investigaciones.html';
 if(nav){
  nav.setAttribute('aria-label','Navegación principal');
  nav.replaceChildren(...primary.map(([href,label])=>{const a=document.createElement('a');a.href=href;a.textContent=label;if(href===currentRoute){a.className='on';a.setAttribute('aria-current',href.includes('#')?'location':'page')}return a}));
@@ -69,7 +69,7 @@ $('header')?.classList.add('catedral-header');
 // Preserve legacy anchors as direct links instead of an intermediate home redirect.
 for(const a of $$('a[href]')){
  const href=a.getAttribute('href');
- if(/^(?:index\.html|https:\/\/johanska\.github\.io\/)(?:#(?:diamante|investigaciones|productos|novedades|lectura|nombres|plano|rail|openModel))$/.test(href))a.href='investigaciones.html'+href.slice(href.indexOf('#'));
+ if(/^(?:index\.html|https:\/\/johanska\.github\.io\/)(?:#(?:diamante|investigaciones|productos|lectura|nombres|plano|rail|openModel))$/.test(href))a.href='investigaciones.html'+href.slice(href.indexOf('#'));
 }
 function plegar(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
 menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));

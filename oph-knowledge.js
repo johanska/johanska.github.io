@@ -22,6 +22,7 @@ const OphKnowledge=(()=>{
   return (m[1]==='index'||m[1]==='investigaciones')?['diamante','investigaciones','productos'].includes(m[2]):docs.get(m[1])?.sections.some(s=>s.anchor===m[2])||false;
  }
  const aliases={
+  'electicist-agent-economy':['electicist agent economy','economia electicista','moneda electicista','economia de agentes','cooperacion entre inteligencias'],
   scg:['scg','coherencia estructural','aforo','reservas','limite compartido','gastos simultaneos'],
   omp:['omp','mmp','protocolo de medicion','observabilidad','procedencia de la medida'],
   ophanim:['ophanim','ofanim','ophanim lite','ojo de catedral'],
@@ -56,6 +57,7 @@ const OphKnowledge=(()=>{
   aprende:['aprende conmigo','mapa de conocimiento','programa de estudio','ruta de aprendizaje']
  };
  const core={
+  'electicist-agent-economy':{intro:'Electicist Agent Economy es una propuesta conceptual para estudiar la cooperación entre agentes, la asignación de recursos computacionales, el conocimiento verificable, la corrección de errores y la reducción del desperdicio. Separa recursos de autoridad.',limits:'Es una investigación futura, no un desarrollo activo. No hay moneda emitida, criptomoneda operativa, mercado funcional, código público ni resultados experimentales acreditados. SCG continúa siendo la prioridad.',results:'La ficha solo expone el problema y las preguntas de investigación; no presenta resultados comprobados.',example:'Como ejemplo hipotético, dos agentes podrían resolver la misma tarea; interesaría reconocer una solución comprobable, una corrección útil o la reducción de cómputo redundante. No es una simulación ni un mecanismo implementado.'},
  scg:{
   intro:'SCG estudia cómo mantener un límite común cuando varias decisiones, individualmente aceptables, pueden entrar en conflicto al combinarse. La pregunta es estructural, no probabilística: ¿qué estados quedan permitidos?',
   example:'Una sala tiene 100 plazas y 99 ocupadas. Dos puertas ven una plaza libre y autorizan una entrada simultánea. El resultado sería 101 personas, a pesar de que cada autorización parecía válida. El laboratorio de SCG permite cambiar dos reservas y un aforo.',
@@ -208,6 +210,7 @@ const OphKnowledge=(()=>{
   const raw=String(q??'').slice(0,500),t=clean(raw);
   if(!t)return out('Escribe una pregunta sobre Catedral.');
   if(privateRequest(t))return out('No tengo acceso a documentos reservados, credenciales ni implementaciones internas. Solo puedo consultar las lecturas incluidas en esta web.',[entry('biblioteca')]);
+  if(/\b(novedades|ultimas noticias|actualizaciones de catedral)\b/.test(t))return out('El archivo global reúne actualizaciones de investigación, tecnología, formación y plataforma. La primera novedad destacada es Electicist Agent Economy, una propuesta conceptual para investigar en el futuro.',[entry('novedades'),entry('electicist-agent-economy')]);
   if(/\b(bases y dimension|base vectorial|independencia lineal|convenio de einstein|notacion indicial|cambio de base)\b/.test(t))return out('La lección Bases y dimensión explica generación, independencia, unicidad de coordenadas y convenio de suma de Einstein, con un laboratorio interactivo.',[entry('aprender-bases'),entry('aprende')],'aprender-bases');
   if(/\b(aprende conmigo|mapa de conocimiento|programa de estudio|ruta de aprendizaje)\b/.test(t))return out('Aprende conmigo organiza un mapa gratuito de materias, módulos y conocimientos previos. Ya puedes estudiar la primera lección, Bases y dimensión, con un laboratorio de cambio de base. Las demás se incorporarán progresivamente.',[entry('aprende'),entry('aprender-bases')],'aprende');
   if(/\b(ejecuta|instala|sube archivo|envia correo|borra|compra|contrata|suscripcion|precio|cuanto cuesta|fecha de lanzamiento)\b/.test(t))return out('No ejecuto acciones externas ni ofrezco precios o fechas de lanzamiento. Puedo explicar los productos y mostrar sus ejemplos.',[section('productos','Productos')]);

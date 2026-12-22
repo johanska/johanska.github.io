@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "noticias": [
+    {
+      "id": "electicist-agent-economy",
+      "title": "Electicist Agent Economy",
+      "subtitle": "Una economía para la cooperación entre inteligencias.",
+      "description": "Exploramos nuevas estructuras económicas destinadas a coordinar inteligencias artificiales, recursos computacionales y contribuciones verificables. Investigamos cómo reconocer el conocimiento verificable, la corrección de errores y la preservación de recursos.",
+      "date": "2026-12-22",
+      "category": "Propuestas conceptuales",
+      "level": 4,
+      "state": "Propuesta conceptual · Investigación futura",
+      "evidence": "Exposición conceptual pública; sin moneda emitida, mercado operativo ni validación experimental.",
+      "image": "electicist-agent-economy.webp",
+      "alt": "Unidad computacional conceptual de cristal y titanio, con la tríada Φ Ψ Ω en el núcleo.",
+      "link": "electicist-agent-economy.html"
+    },
+    {
+      "id": "lorentz-qed",
+      "title": "Invariancia de Lorentz en QED",
+      "description": "Explora un cono de luz 3D, espinores y campos electromagnéticos que cambian de marco sin perder sus invariantes.",
+      "date": "2026-12-21",
+      "category": "Laboratorios y cursos",
+      "level": 3,
+      "state": "Lección · Conocimiento establecido",
+      "evidence": "Explicación matemática y laboratorio interactivo.",
+      "image": "advanced-physics.webp",
+      "alt": "Esquema de cono de luz",
+      "link": "aprender-lorentz-qed.html"
+    },
+    {
+      "id": "maestrias",
+      "title": "Maestrías de Catedral",
+      "description": "Diez insignias originales para diez ciclos completos del programa.",
+      "date": "2026-12-21",
+      "category": "Plataforma",
+      "level": 2,
+      "state": "Funcionalidad educativa disponible",
+      "evidence": "Espacio de estudio local e insignias.",
+      "image": null,
+      "alt": "",
+      "link": "mi-estudio.html"
+    },
+    {
+      "id": "noether",
+      "title": "Simetrías y teorema de Noether",
+      "description": "De la acción a una corriente conservada, con un laboratorio de campos.",
+      "date": "2026-12-21",
+      "category": "Laboratorios y cursos",
+      "level": 3,
+      "state": "Lección · Conocimiento establecido",
+      "evidence": "Lección y laboratorio de campos.",
+      "image": "advanced-math.webp",
+      "alt": "Representación de estructura matemática",
+      "link": "aprender-noether.html"
+    },
+    {
+      "id": "atlas",
+      "title": "Atlas del conocimiento",
+      "description": "Explora las relaciones entre materias, temas y trabajos de Catedral en un mapa tridimensional.",
+      "date": "2026-12-20",
+      "category": "Plataforma",
+      "level": 2,
+      "state": "Visualización interactiva disponible",
+      "evidence": "Atlas y enlaces entre materias y trabajos públicos.",
+      "image": "advanced-intelligence.webp",
+      "alt": "Red relacional conceptual",
+      "link": "atlas.html"
+    },
+    {
+      "id": "estudio",
+      "title": "Mi espacio de estudio",
+      "description": "Progreso local, retos y un mapa personal de las materias; corrección de maquetación.",
+      "date": "2026-12-20",
+      "category": "Plataforma",
+      "level": 2,
+      "state": "Funcionalidad educativa disponible",
+      "evidence": "Espacio local; no es una cuenta sincronizada.",
+      "image": null,
+      "alt": "",
+      "link": "mi-estudio.html"
+    },
+    {
+      "id": "bases",
+      "title": "Bases y dimensión",
+      "description": "Álgebra lineal, coordenadas, convenio de Einstein y experimentos interactivos.",
+      "date": "2026-12-20",
+      "category": "Laboratorios y cursos",
+      "level": 1,
+      "state": "Lección · Conocimiento establecido",
+      "evidence": "Lección, ejercicios y laboratorio.",
+      "image": "advanced-math.webp",
+      "alt": "Ilustración matemática",
+      "link": "aprender-bases.html"
+    },
+    {
+      "id": "derecho-romano",
+      "title": "Derecho romano",
+      "description": "Incorporación al itinerario previsto; lecciones aún pendientes.",
+      "date": "2026-12-20",
+      "category": "Laboratorios y cursos",
+      "level": 1,
+      "state": "Contenidos previstos",
+      "evidence": "Itinerario de aprendizaje, sin lecciones publicadas en esta actualización.",
+      "image": null,
+      "alt": "",
+      "link": "aprende.html"
+    }
+  ]
+}
