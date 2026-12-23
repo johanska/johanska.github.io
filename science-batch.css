@@ -1,0 +1,15 @@
+.batch-lab{margin:1.75rem 0;padding:clamp(16px,3vw,30px);border:1px solid #e1e8ef;border-radius:22px;background:#f8fafc;color:#16263b}
+.batch-lab canvas{display:block;width:100%;height:auto;max-width:720px;margin:auto;background:#fff;border-radius:15px}
+.batch-inputs,.batch-three,.batch-publications{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px;margin:18px 0}
+.batch-inputs label{display:flex;flex-direction:column;gap:8px;font-size:.95rem;font-weight:600;min-width:0}
+.batch-inputs output{font-variant-numeric:tabular-nums;color:#0865ba}
+.batch-inputs input{width:100%;accent-color:#0871ce}
+.batch-check{display:flex;align-items:center;gap:8px}
+.batch-three>div,.batch-publications>a{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px}
+.batch-publications>a{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#17212b}
+.batch-publications>a:hover,.batch-publications>a:focus-visible{border-color:#0871ce;box-shadow:0 6px 24px #1477d414}
+.batch-publications>a strong{font-size:1.2rem}
+.batch-publications>a span{color:#394959}
+.batch-publications>a small{color:#0864b6}
+.batch-lab [role=status]{font-size:.95rem;min-height:3em}
+.batch-lab .study-primary{margin-top:8px}

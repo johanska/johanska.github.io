@@ -1355,9 +1355,9 @@
           "temas": [
             {
               "id": "fisica-termodinamica-temperatura-y-equilibrio-termico",
-              "titulo": "Temperatura y equilibrio térmico",
-              "estado": "pendiente",
-              "leccion": null
+              "titulo": "Temperatura y equilibrio térmico · Ley cero",
+              "estado": "publicada",
+              "leccion": "aprender-ley-cero.html"
             },
             {
               "id": "fisica-termodinamica-gases-ideales",
@@ -1943,6 +1943,12 @@
               "titulo": "Conjuntos causales y pregeometría",
               "estado": "pendiente",
               "leccion": null
+            },
+            {
+              "id": "fisica-cosmologia-teoria-de-cuerdas",
+              "titulo": "Teoría de cuerdas: geometría y gravedad cuántica",
+              "estado": "publicada",
+              "leccion": "aprender-teoria-cuerdas.html"
             },
             {
               "id": "fisica-cosmologia-problemas-abiertos-de-gravedad-cuantica",

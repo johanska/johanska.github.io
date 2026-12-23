@@ -24,6 +24,9 @@ const research=[
 ['ondas','Amplitud y frecuencia','fisica-oscilaciones','Ondas y parámetros de oscilación.'],
 ['observador','La información del observador','fisica-cuantica','Información, medición y observables.']]],
 ['sis','Sistemas y computación',[
+['secu-tgc-operadores','Notación de operadores SECU/TGC','matematicas-logica','Gramática matemática de relaciones, transformación y coherencia.'],
+['secu-tgc-formalizacion','Formalización matemática SECU/TGC','informatica-formal','Operadores, restricciones y arquitectura formal.'],
+['avt-omega-lite','AVT–Ω Lite','informatica-formal','Verificación proporcional y responsabilidad.'],
 ['scg','SCG','informatica-formal','Invariantes y verificación de sistemas.'],
 ['omp','OMP','informatica-sistemas','Observabilidad de sistemas computacionales.'],
 ['ophanim','OPHANIM','informatica-ia','Interfaz de orientación y sistemas de IA.'],
@@ -44,6 +47,18 @@ const research=[
 ['negativos','Lo que no funcionó','filosofia-conocimiento','Resultados negativos y revisión de hipótesis.']]]
 ];
 const conceptual=[
+["fisica-termodinamica-temperatura-y-equilibrio-termico", "matematicas-logica-conjuntos-y-relaciones", "La igualdad térmica define clases de equivalencia."],
+["fisica-termodinamica-temperatura-y-equilibrio-termico", "fisica-termodinamica-segunda-ley-y-entropia", "La segunda ley aporta la dirección de procesos espontáneos."],
+["fisica-termodinamica-temperatura-y-equilibrio-termico", "r:ordenes", "Equivalencia y orden son relaciones matemáticas diferentes."],
+["fisica-cosmologia-teoria-de-cuerdas", "matematicas-geometria-diferencial", "La compactificación depende de la geometría interna."],
+["fisica-cosmologia-teoria-de-cuerdas", "fisica-campos-teoria-cuantica-de-campos", "La conexión holográfica relaciona teorías gravitatorias y teorías de campos."],
+["fisica-cosmologia-teoria-de-cuerdas", "r:causal", "Dos enfoques diferentes para estudiar los fundamentos del espacio-tiempo."],
+["r:secu-tgc-operadores", "r:secu-tgc-formalizacion", "El suplemento amplía el lenguaje de operadores."],
+["r:secu-tgc-operadores", "r:electicismo", "Conexión filosófica y formal."],
+["r:secu-tgc-formalizacion", "r:avt-omega-lite", "Formalización y verificación proporcional."],
+["r:avt-omega-lite", "r:axioma", "La responsabilidad y protección del vulnerable fundamentan restricciones."],
+["r:secu-tgc-formalizacion", "r:ophanim", "El suplemento presenta una arquitectura conceptual de auditoría."],
+
 ["fisica-campos-invariancia-lorentz-qed","fisica-lagrangiana-simetrias-y-teorema-de-noether","Las simetrías de la acción conectan la teoría de campos y las leyes de conservación."],
 ["fisica-campos-invariancia-lorentz-qed","fisica-campos-simetrias-gauge","QED combina covarianza de Lorentz con una simetría gauge U(1) distinta."],
 ["fisica-campos-invariancia-lorentz-qed","fisica-campos-teoria-cuantica-de-campos","La lagrangiana clásica relativista es un punto de partida para la cuantización."],

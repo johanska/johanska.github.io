@@ -2,6 +2,51 @@
   "version": 2,
   "noticias": [
     {
+      "id": "secu-tgc-formalizacion-ficha",
+      "title": "Formalización matemática SECU/TGC",
+      "subtitle": "Publicación de junio de 2026 · incorporada al catálogo",
+      "description": "Formalización de operadores y correspondencias con una arquitectura computacional auditable.",
+      "date": "2026-12-23",
+      "category": "Publicaciones",
+      "level": 3,
+      "state": "Prepublicación · v0.1",
+      "evidence": "Registro Zenodo: 10.5281/zenodo.20572986",
+      "image": "advanced-intelligence.webp",
+      "alt": "Representación conceptual de estructuras de información",
+      "link": "secu-tgc-formalizacion.html",
+      "scope": "investigacion"
+    },
+    {
+      "id": "avt-omega-lite-ficha",
+      "title": "AVT–Ω Lite",
+      "subtitle": "Publicación de junio de 2026 · incorporada al catálogo",
+      "description": "Diseño de una arquitectura de verificación proporcional al riesgo para decisiones humanas, documentos y software.",
+      "date": "2026-12-23",
+      "category": "Publicaciones",
+      "level": 3,
+      "state": "Prepublicación · v1.8",
+      "evidence": "Registro Zenodo: 10.5281/zenodo.20547762",
+      "image": "advanced-intelligence.webp",
+      "alt": "Representación conceptual de estructuras de información",
+      "link": "avt-omega-lite.html",
+      "scope": "investigacion"
+    },
+    {
+      "id": "secu-tgc-operadores-ficha",
+      "title": "Notación de operadores SECU/TGC",
+      "subtitle": "Publicación de junio de 2026 · incorporada al catálogo",
+      "description": "Una gramática formal para representar estructuras, transformaciones y la coherencia de relaciones.",
+      "date": "2026-12-23",
+      "category": "Publicaciones",
+      "level": 3,
+      "state": "Prepublicación · v1.0",
+      "evidence": "Registro Zenodo: 10.5281/zenodo.20480741",
+      "image": "advanced-intelligence.webp",
+      "alt": "Representación conceptual de estructuras de información",
+      "link": "secu-tgc-operadores.html",
+      "scope": "investigacion"
+    },
+    {
       "id": "electicist-agent-economy",
       "title": "Electicist Agent Economy",
       "subtitle": "Una economía para la cooperación entre inteligencias.",
@@ -127,6 +172,36 @@
       "image": null,
       "alt": "",
       "link": "aprende.html",
+      "scope": "investigacion"
+    },
+    {
+      "id": "aprender-ley-cero",
+      "title": "Ley cero de la termodinámica",
+      "subtitle": "Nueva lección de Aprende conmigo",
+      "description": "Temperatura, equilibrio térmico y la matemática de las relaciones de equivalencia.",
+      "date": "2026-12-23",
+      "category": "Laboratorios y cursos",
+      "level": 2,
+      "state": "Lección educativa",
+      "evidence": "Explicación, ejercicio y modelo didáctico interactivo.",
+      "image": "advanced-physics.webp",
+      "alt": "Representación conceptual de geometría física",
+      "link": "aprender-ley-cero.html",
+      "scope": "investigacion"
+    },
+    {
+      "id": "aprender-teoria-cuerdas",
+      "title": "Teoría de cuerdas: geometría y gravedad cuántica",
+      "subtitle": "Nueva lección de Aprende conmigo",
+      "description": "De los modos de una cuerda a las dimensiones compactas, la holografía y las preguntas abiertas.",
+      "date": "2026-12-23",
+      "category": "Laboratorios y cursos",
+      "level": 2,
+      "state": "Lección educativa",
+      "evidence": "Explicación, ejercicio y modelo didáctico interactivo.",
+      "image": "advanced-physics.webp",
+      "alt": "Representación conceptual de geometría física",
+      "link": "aprender-teoria-cuerdas.html",
       "scope": "investigacion"
     }
   ]
