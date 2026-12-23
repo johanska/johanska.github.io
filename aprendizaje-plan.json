@@ -1744,6 +1744,12 @@
               "leccion": null
             },
             {
+              "id": "fisica-cuantica-correlaciones-heisenberg",
+              "titulo": "Correlaciones y orden temporal en mecánica cuántica",
+              "estado": "publicada",
+              "leccion": "aprender-correlaciones.html"
+            },
+            {
               "id": "fisica-cuantica-pozo-de-potencial-y-oscilador",
               "titulo": "Pozo de potencial y oscilador",
               "estado": "pendiente",
@@ -1888,6 +1894,12 @@
               "titulo": "Teoría cuántica de campos",
               "estado": "pendiente",
               "leccion": null
+            },
+            {
+              "id": "fisica-campos-integrales-de-camino",
+              "titulo": "Integrales de camino, funciones de Green y propagadores",
+              "estado": "publicada",
+              "leccion": "aprender-integrales-camino.html"
             },
             {
               "id": "fisica-campos-invariancia-lorentz-qed",

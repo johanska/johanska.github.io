@@ -18,6 +18,7 @@ const research=[
 ['geometria','Curvas y superficies','matematicas-geometria-diferencial','Geometría diferencial y visualización.'],
 ['coaliciones','TGC · Poder de una coalición','economia-juegos','Decisión colectiva y coaliciones.']]],
 ['fis','Investigaciones físicas',[
+['grafeno-angulo-magico','Grafeno de ángulo mágico','fisica-campos-materia-condensada','Interpretación conceptual de geometría y estados.'],
 ['secu-time','SECU-Time','fisica-cuantica','Interpretación conceptual de tiempos de transición.'],
 ['secu-jc','SECU–JC','fisica-cuantica-abierta','Sistemas cuánticos abiertos, observables y comparación de trayectorias.'],
 ['gravedad','Gravedad electicista','matematicas-ecuaciones','Modelos dinámicos y simulación de campos.'],
@@ -28,6 +29,8 @@ const research=[
 ['secu-tgc-operadores','Notación de operadores SECU/TGC','matematicas-logica','Gramática matemática de relaciones, transformación y coherencia.'],
 ['secu-tgc-formalizacion','Formalización matemática SECU/TGC','informatica-formal','Operadores, restricciones y arquitectura formal.'],
 ['avt-omega-lite','AVT–Ω Lite','informatica-formal','Verificación proporcional y responsabilidad.'],
+['secu-agent-kernel','SECU-Agent Kernel','fisica-cuantica-abierta','Auditoría de trayectorias parciales.'],
+['avt-omega-manual','AVT–Ω · Manual','derecho-digital-gobernanza-de-inteligencia-artificial','Evaluación doctrinal de autoridad.'],
 ['avt-omega','AVT–Ω','derecho-digital-gobernanza-de-inteligencia-artificial','Legitimidad operativa y verificación.'],
 ['secu-replication','SECU Open Replication Capsule','informatica-formal','Auditoría reproducible de trayectorias parciales.'],
 ['scg','SCG','informatica-formal','Invariantes y verificación de sistemas.'],
@@ -37,6 +40,7 @@ const research=[
 ['mesetas','SECU–Anti-Plateau','matematicas-numerica','Búsqueda, optimización y estancamiento.'],
 ['desarrollos','Otros desarrollos de Catedral','informatica-ingenieria','Sistemas computacionales y diseño.']]],
 ['hum','Filosofía y ciencias humanas',[
+['centros-memoria-verdad','Centros, memoria y verdad','filosofia-conocimiento-creencia-verdad-y-justificacion','Orientación, memoria y juicio en una lectura filosófica.'],
 ['axioma','Axioma 0','filosofia-etica','Protección del nodo vulnerable y responsabilidad.'],
 ['carta','Carta del Faro','filosofia-etica','Principios filosóficos y responsabilidad.'],
 ['electicismo','Electicismo','filosofia-metafisica','Cambio, posibilidad y estructura conceptual.'],
@@ -50,6 +54,21 @@ const research=[
 ['negativos','Lo que no funcionó','filosofia-conocimiento','Resultados negativos y revisión de hipótesis.']]]
 ];
 const conceptual=[
+["fisica-cuantica-correlaciones-heisenberg", "fisica-cuantica-conmutadores-e-incertidumbre", "El orden de operadores depende de su conmutador."],
+["fisica-cuantica-correlaciones-heisenberg", "fisica-cuantica-pozo-de-potencial-y-oscilador", "Correladores exactos del oscilador."],
+["fisica-cuantica-correlaciones-heisenberg", "fisica-campos-integrales-de-camino", "Los correladores ordenados conectan el formalismo de operadores y el funcional."],
+["fisica-campos-integrales-de-camino", "matematicas-ecuaciones-funciones-de-green", "Las condiciones de contorno seleccionan el inverso diferencial."],
+["fisica-campos-integrales-de-camino", "fisica-campos-simetrias-gauge", "Extensión del formalismo a teorías gauge."],
+["fisica-campos-integrales-de-camino", "fisica-campos-teoria-cuantica-de-campos", "Puente al funcional generador y perturbación."],
+["r:secu-agent-kernel", "r:secu-replication", "Publicaciones relacionadas sobre trayectorias parciales."],
+["r:secu-agent-kernel", "r:secu-jc", "Aplicación metodológica en trayectorias tipo Jaynes–Cummings."],
+["r:avt-omega-manual", "r:avt-omega", "Obras posteriores relacionadas con registros individuales."],
+["r:avt-omega-manual", "r:axioma", "Ética y autorización proporcional."],
+["r:centros-memoria-verdad", "r:electicismo", "Fundamentos interpretativos del Electicismo."],
+["r:centros-memoria-verdad", "r:avt-omega-manual", "Juicio, justificación y autoridad."],
+["r:grafeno-angulo-magico", "r:secu-time", "Relación conceptual entre geometría y observación."],
+["r:grafeno-angulo-magico", "fisica-campos-cristales-y-bandas", "Estructura y propiedades electrónicas."],
+
 ["matematicas-algebra-funciones-dominio-y-recorrido", "matematicas-calculo1", "Composición y continuidad preparan el cálculo."],
 ["matematicas-algebra-funciones-dominio-y-recorrido", "matematicas-calculo2-funciones-de-varias-variables", "Las funciones admiten dominios vectoriales."],
 ["fisica-campos-simetrias-gauge", "matematicas-geometria-diferencial-espacios-tangentes-y-cotangentes", "Los fibrados y conexiones se apoyan en la geometría diferencial."],
