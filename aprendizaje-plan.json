@@ -88,8 +88,8 @@
             {
               "id": "matematicas-algebra-funciones-dominio-y-recorrido",
               "titulo": "Funciones, dominio y recorrido",
-              "estado": "pendiente",
-              "leccion": null
+              "estado": "publicada",
+              "leccion": "aprender-funciones.html"
             },
             {
               "id": "matematicas-algebra-exponenciales-y-logaritmos",
@@ -1856,8 +1856,8 @@
             {
               "id": "fisica-campos-simetrias-gauge",
               "titulo": "Simetrías gauge",
-              "estado": "pendiente",
-              "leccion": null
+              "estado": "publicada",
+              "leccion": "aprender-gauge.html"
             },
             {
               "id": "fisica-campos-interacciones-y-modelo-estandar",
@@ -3146,7 +3146,45 @@
               "id": "derecho-fundamentos-normas-y-fuentes-del-derecho",
               "titulo": "Normas y fuentes del derecho",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "INTRODUCCIÓN I -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=TX_y9oeMgwc",
+                  "fecha": "2023-11-12"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "INTRODUCCIÓN II -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=-aVlDhjXBYg",
+                  "fecha": "2023-11-12"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "¿DÓNDE VIENE REGULADO EL DERECHO CIVIL? -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=9JSltGubTCM",
+                  "fecha": "2023-11-13"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHOS CIVILES FORALES -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=Y0oFh5UDzgY",
+                  "fecha": "2023-11-14"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "EL ORDENAMIENTOJURÍDICO -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=dw3s-9qVMmY",
+                  "fecha": "2023-11-15"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "INTRODUCCIÓN AL ORDENAMIENTO JURÍDICO Y LAS FUNETES DEL DERECHO -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=bWEVyIwA-Hc",
+                  "fecha": "2023-11-20"
+                }
+              ]
             },
             {
               "id": "derecho-fundamentos-jerarquia-normativa",
@@ -3158,13 +3196,47 @@
               "id": "derecho-fundamentos-interpretacion-juridica",
               "titulo": "Interpretación jurídica",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "LA APLICACIÓN DE LAS LEYES EN EL ORDENAMIENTO JURÍDICO -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=gtXsr217R4o",
+                  "fecha": "2023-11-28"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "INTRODUCCIÓN A LA VIGENCIA Y EFICACIA DE LAS NORMAS -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=m8K6gMl3euY",
+                  "fecha": "2023-11-30"
+                }
+              ]
             },
             {
               "id": "derecho-fundamentos-sujetos-derechos-y-obligaciones",
               "titulo": "Sujetos, derechos y obligaciones",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "INTRODUCCIÓN A LAS RELACIONES JURÍDICAS -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=1FuV7aJfHqA",
+                  "fecha": "2023-12-06"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "INTRODUCCIÓN AL EJERCICIO DE LOS DERECHOS  -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=zoGJF-HKbOY",
+                  "fecha": "2023-12-07"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "INTRODUCCIÓN A LA PRESCRIPCIÓN Y CADUCIDAD -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=QObAPb7qm-4",
+                  "fecha": "2024-01-11"
+                }
+              ]
             },
             {
               "id": "derecho-fundamentos-estado-de-derecho",
@@ -3183,7 +3255,27 @@
               "id": "derecho-romano-historia-y-fuentes-del-derecho-romano",
               "titulo": "Historia y fuentes del derecho romano",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHO ROMANO--INTRODUCCIÓN AL MUNDO ROMANO #1",
+                  "url": "https://www.youtube.com/watch?v=O9NDzqN3e70",
+                  "fecha": "2023-01-18"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHO ROMANO--INTRODUCCIÓN AL MUNDO ROMANO #2",
+                  "url": "https://www.youtube.com/watch?v=GeagP7RBcCM",
+                  "fecha": "2023-01-19"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHO ROMANO--INTRODUCCIÓN AL MUNDO ROMANO #3",
+                  "url": "https://www.youtube.com/watch?v=exBTNT7fcqc",
+                  "fecha": "2023-01-20"
+                }
+              ]
             },
             {
               "id": "derecho-romano-organizacion-politica-y-juridica-de-roma",
@@ -3195,31 +3287,281 @@
               "id": "derecho-romano-personas-y-familia",
               "titulo": "Personas y familia",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "EL SUJETO DEL DERECHO Y OBLIGACIONES -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=Tq4UmW5YNgs",
+                  "fecha": "2023-01-22"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "EL STATUS DEL SUJETO EN ROMA   -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=jUfif_jIeGY",
+                  "fecha": "2023-01-26"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA CAPACIDAD JURÍDICA Y LA CAPACIDAD DE OBRAR EN ROMA --DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=7iyaYgRxmUk",
+                  "fecha": "2023-02-01"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LAS PERSONAS JURÍDICAS, ASOCIACIONES Y FUNDACIONES -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=lXjF7PlP728",
+                  "fecha": "2023-02-02"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "La Familia y el Poder -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=5S1bMcT2Q2E",
+                  "fecha": "2023-09-28"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "EL MATRIMONIO ROMANO -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=IKvXwJA5GKs",
+                  "fecha": "2023-09-28"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "La Tutela y la Curatela en el Panorama Jurídico -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=UzUXiq6CTV4",
+                  "fecha": "2023-10-02"
+                }
+              ]
             },
             {
               "id": "derecho-romano-cosas-posesion-y-propiedad",
               "titulo": "Cosas, posesión y propiedad",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHOS REALES AL DETALLE LAS COSAS Y SUS CLASES -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=VVY-9_zoqWg",
+                  "fecha": "2023-06-13"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LOS DERECHOS REALES EN GENERAL -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=8Sh0bPvoFyw",
+                  "fecha": "2023-06-14"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA PROPIEDAD I  -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=0q2vm8B8TSg",
+                  "fecha": "2023-07-27"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA PROPIEDAD II -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=xB4SjPAOjYM",
+                  "fecha": "2023-07-28"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA PROPIEDAD III -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=5lTmdFs23rs",
+                  "fecha": "2023-08-02"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA POSESIÓN I -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=bQmXHxLWSZQ",
+                  "fecha": "2023-08-04"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA POSESIÓN II -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=hWF-xtmqalc",
+                  "fecha": "2023-08-10"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHOS REALES -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=u3_BjaHss1M",
+                  "fecha": "2023-08-21"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHOS REALES De Garantía \"Prenda e Hipoteca\"  -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=ZfeDV1JXFLc",
+                  "fecha": "2023-08-24"
+                }
+              ]
             },
             {
               "id": "derecho-romano-obligaciones-y-contratos",
               "titulo": "Obligaciones y contratos",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "LOS NEGOCIOS JURÍDICOS -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=_esacHzN_1g",
+                  "fecha": "2023-03-25"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA OBLIGACIÓN, Parte I  -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=93HMiW8DDz0",
+                  "fecha": "2023-08-28"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA OBLIGACIÓN, Parte II  -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=L7IcEBa5rc0",
+                  "fecha": "2023-08-29"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "La Eficacia y Fuentes de las Obligaciones -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=DIKuM7hmAkk",
+                  "fecha": "2023-09-05"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "EL CONTRATO PARTE I -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=tHSyy2EkedI",
+                  "fecha": "2023-09-05"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "EL CONTRATO PARTE II -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=f-yirSghny8",
+                  "fecha": "2023-09-09"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "Las Obligaciones \" Actos Ilícitos\" \"Acto Lícito No Contractual\" -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=f83axrL4DMo",
+                  "fecha": "2023-09-12"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "Cumplimiento e Incumplimiento de las Obligaciones   -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=NLEG6LpJxFk",
+                  "fecha": "2023-09-16"
+                }
+              ]
             },
             {
               "id": "derecho-romano-sucesiones",
               "titulo": "Sucesiones",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "La Herencia  -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=X5UrcjLuQFA",
+                  "fecha": "2023-10-05"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "las hereditas y bonorum possessio -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=Jh4mQ0QB1t8",
+                  "fecha": "2023-10-06"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA DELACIÓN -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=YS5HAdGsPHE",
+                  "fecha": "2023-10-14"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "EL ACRECIMIENTO -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=uoK2pmRlBbg",
+                  "fecha": "2023-10-23"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA HERENCIA YACENTE -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=1s9dq-po6kY",
+                  "fecha": "2023-10-23"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA ADQUISICIÓN DE LA HERENCIA -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=ALYFaqn0vck",
+                  "fecha": "2023-10-24"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA COLACIÓN -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=tMOVhVwsvE4",
+                  "fecha": "2023-10-25"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA SUCESIÓN TESTAMENTARIA \"primera parte\" -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=ZYl8ZLb1Y60",
+                  "fecha": "2023-10-30"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA SUCESIÓN TESTAMENTARIA \"segunda parte\" -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=QHtGX0ids3U",
+                  "fecha": "2023-10-31"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA SUCESIÓN INTESTADA -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=oSJcfm2SzgU",
+                  "fecha": "2023-11-07"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "EL LEGADO -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=z_P5gpr1qq0",
+                  "fecha": "2023-11-08"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA DONACIÓN -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=1CIxsQZnC9g",
+                  "fecha": "2023-11-09"
+                }
+              ]
             },
             {
               "id": "derecho-romano-acciones-y-proceso-romano",
               "titulo": "Acciones y proceso romano",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "PROCEDIMIENTO CIVIL I -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=AgftzqWFe_w",
+                  "fecha": "2023-04-19"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "PROCEDIMIENTO CIVIL II -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=0nbK8lvrfWY",
+                  "fecha": "2023-05-01"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "PROCEDIMIENTO CIVIL III -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=jlbx3yCIs9g",
+                  "fecha": "2023-05-09"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "LA PROTECCIÓN JURÍDICA EXTRAPROCESAL Y COGNITIO EXTRA ORDINEM -- DERECHO ROMANO",
+                  "url": "https://www.youtube.com/watch?v=1qTi6cHEJUs",
+                  "fecha": "2023-06-12"
+                }
+              ]
             }
           ]
         },
@@ -3232,7 +3574,15 @@
               "id": "derecho-constitucional-constitucion-y-poderes-del-estado",
               "titulo": "Constitución y poderes del Estado",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "INTRODUCCIÓN Y DESARROLLO DE LA CONSTITUCIÓN ESPAÑOLA -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=zKo83PClnxw",
+                  "fecha": "2023-11-16"
+                }
+              ]
             },
             {
               "id": "derecho-constitucional-derechos-fundamentales",
@@ -3250,7 +3600,15 @@
               "id": "derecho-constitucional-derecho-de-la-union-europea",
               "titulo": "Derecho de la Unión Europea",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "INTRODUCCIÓN AL DERECHO DE LA UNIÓN EUROPEA -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=et4APw2-uXw",
+                  "fecha": "2023-11-27"
+                }
+              ]
             },
             {
               "id": "derecho-constitucional-control-de-constitucionalidad",
@@ -3269,7 +3627,27 @@
               "id": "derecho-civil-persona-y-capacidad",
               "titulo": "Persona y capacidad",
               "estado": "pendiente",
-              "leccion": null
+              "leccion": null,
+              "recursos": [
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHOS DE LA PERSONA (parte 1) -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=0gecZqUU2Xg",
+                  "fecha": "2024-01-22"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHOS DE LA PERSONA (parte 2) -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=BTxbQ2_KhjI",
+                  "fecha": "2024-02-08"
+                },
+                {
+                  "tipo": "video",
+                  "titulo": "DERECHOS DE LA PERSONALIDAD (parte 1) -- DERECHO CIVIL",
+                  "url": "https://www.youtube.com/watch?v=zoALH8i88yU",
+                  "fecha": "2024-02-22"
+                }
+              ]
             },
             {
               "id": "derecho-civil-obligaciones-y-contratos",

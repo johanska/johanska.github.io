@@ -13,3 +13,5 @@
 .batch-publications>a small{color:#0864b6}
 .batch-lab [role=status]{font-size:.95rem;min-height:3em}
 .batch-lab .study-primary{margin-top:8px}
+
+.video-links{list-style:none;padding:0!important;display:grid;gap:8px}.video-links li{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid #e3e7ed;padding:12px 0}.video-links a{font-weight:550;overflow-wrap:anywhere}.video-links time{color:#5d6875;font-size:.8rem;white-space:nowrap}.video-group{scroll-margin-top:100px}@media(max-width:600px){.video-links li{flex-direction:column;gap:4px}}

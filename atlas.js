@@ -4,8 +4,8 @@ const $=id=>document.getElementById(id);
 const canvas=$('atlas-canvas'),ctx=canvas?.getContext('2d');if(!canvas||!ctx)return;
 const root='catedral',researchRoot='investigacion';
 const nodes=new Map(),edges=new Map(),links=[];
-const types={root:'Mapa general',discipline:'Materia',module:'Módulo',topic:'Tema',research:'Trabajo de Catedral',group:'Área de investigación'};
-const colors={root:'#0769c8',discipline:'#1477d4',module:'#4b91d3',topic:'#809bb4',research:'#9b71bf',group:'#986ab6'};
+const types={root:'Mapa general',discipline:'Materia',module:'Módulo',topic:'Tema',research:'Trabajo de Catedral',resource:'Recurso educativo',group:'Área de investigación'};
+const colors={root:'#0769c8',discipline:'#1477d4',module:'#4b91d3',topic:'#809bb4',research:'#9b71bf',resource:'#268f8c',group:'#986ab6'};
 function node(id,title,type,desc,href,status=''){if(nodes.has(id))throw Error('Nodo duplicado: '+id);nodes.set(id,{id,title,type,desc,href,status});edges.set(id,[])}
 function edge(a,b,reason,kind='hierarchy'){if(!nodes.has(a)||!nodes.has(b)||a===b)return false;if(edges.get(a).some(x=>x.id===b))return false;edges.get(a).push({id:b,reason,kind});edges.get(b).push({id:a,reason,kind});links.push({a,b,kind});return true}
 const research=[
@@ -18,6 +18,7 @@ const research=[
 ['geometria','Curvas y superficies','matematicas-geometria-diferencial','Geometría diferencial y visualización.'],
 ['coaliciones','TGC · Poder de una coalición','economia-juegos','Decisión colectiva y coaliciones.']]],
 ['fis','Investigaciones físicas',[
+['secu-time','SECU-Time','fisica-cuantica','Interpretación conceptual de tiempos de transición.'],
 ['secu-jc','SECU–JC','fisica-cuantica-abierta','Sistemas cuánticos abiertos, observables y comparación de trayectorias.'],
 ['gravedad','Gravedad electicista','matematicas-ecuaciones','Modelos dinámicos y simulación de campos.'],
 ['frontera','Qué medir en la frontera','fisica-magnitudes','Medida de observables y dependencia de la región.'],
@@ -27,6 +28,8 @@ const research=[
 ['secu-tgc-operadores','Notación de operadores SECU/TGC','matematicas-logica','Gramática matemática de relaciones, transformación y coherencia.'],
 ['secu-tgc-formalizacion','Formalización matemática SECU/TGC','informatica-formal','Operadores, restricciones y arquitectura formal.'],
 ['avt-omega-lite','AVT–Ω Lite','informatica-formal','Verificación proporcional y responsabilidad.'],
+['avt-omega','AVT–Ω','derecho-digital-gobernanza-de-inteligencia-artificial','Legitimidad operativa y verificación.'],
+['secu-replication','SECU Open Replication Capsule','informatica-formal','Auditoría reproducible de trayectorias parciales.'],
 ['scg','SCG','informatica-formal','Invariantes y verificación de sistemas.'],
 ['omp','OMP','informatica-sistemas','Observabilidad de sistemas computacionales.'],
 ['ophanim','OPHANIM','informatica-ia','Interfaz de orientación y sistemas de IA.'],
@@ -47,6 +50,18 @@ const research=[
 ['negativos','Lo que no funcionó','filosofia-conocimiento','Resultados negativos y revisión de hipótesis.']]]
 ];
 const conceptual=[
+["matematicas-algebra-funciones-dominio-y-recorrido", "matematicas-calculo1", "Composición y continuidad preparan el cálculo."],
+["matematicas-algebra-funciones-dominio-y-recorrido", "matematicas-calculo2-funciones-de-varias-variables", "Las funciones admiten dominios vectoriales."],
+["fisica-campos-simetrias-gauge", "matematicas-geometria-diferencial-espacios-tangentes-y-cotangentes", "Los fibrados y conexiones se apoyan en la geometría diferencial."],
+["fisica-campos-simetrias-gauge", "matematicas-geometria-diferencial-metricas-y-conexiones", "Las conexiones permiten comparar fibras."],
+["r:secu-time", "fisica-campos-simetrias-gauge", "Simetrías y representación de observables; conexión temática."],
+["r:secu-replication", "r:secu-jc", "Auditoría de observaciones; cápsula distinta del experimento SECU–JC."],
+["r:secu-replication", "r:observador", "Observación parcial y límites de inferencia."],
+["r:avt-omega", "r:avt-omega-lite", "Versión doctrinal y aplicación proporcional."],
+["r:avt-omega", "r:axioma", "Legitimidad, daño y revisión."],
+["r:avt-omega", "r:ophanim", "Puente técnico conceptual."],
+["derecho-fundamentos", "r:avt-omega", "Normas, autoridad y justificación."],
+
 ["fisica-termodinamica-temperatura-y-equilibrio-termico", "matematicas-logica-conjuntos-y-relaciones", "La igualdad térmica define clases de equivalencia."],
 ["fisica-termodinamica-temperatura-y-equilibrio-termico", "fisica-termodinamica-segunda-ley-y-entropia", "La segunda ley aporta la dirección de procesos espontáneos."],
 ["fisica-termodinamica-temperatura-y-equilibrio-termico", "r:ordenes", "Equivalencia y orden son relaciones matemáticas diferentes."],
@@ -98,7 +113,7 @@ function build(p){
  for(const d of p.disciplinas){
   const count=d.modulos.reduce((n,m)=>n+m.temas.length,0);node(d.id,d.titulo,'discipline',d.descripcion+' '+d.modulos.length+' módulos · '+count+' temas previstos.','aprende.html#'+d.id);edge(root,d.id,'Materia del itinerario');
   for(const m of d.modulos){node(m.id,m.titulo,'module','Antes de empezar: '+m.prerrequisitos+' '+m.temas.length+' temas.','aprende.html#'+m.id);edge(d.id,m.id,'Módulo de '+d.titulo);
-   for(const t of m.temas){const published=t.estado==='publicada'&&/^[a-z0-9-]+\.html$/.test(t.leccion||'');node(t.id,t.titulo,'topic',published?'Lección disponible en la biblioteca educativa.':'Tema previsto; todavía no hay una lección publicada.',published?t.leccion:'aprende.html#'+t.id,published?'Lección publicada':'Pendiente');edge(m.id,t.id,'Tema del módulo')}
+   for(const t of m.temas){const published=t.estado==='publicada'&&/^[a-z0-9-]+\.html$/.test(t.leccion||'');node(t.id,t.titulo,'topic',published?'Lección disponible en la biblioteca educativa.':'Tema previsto; todavía no hay una lección publicada.',published?t.leccion:'aprende.html#'+t.id,published?'Lección publicada':'Pendiente');edge(m.id,t.id,'Tema del módulo');if(Array.isArray(t.recursos)&&t.recursos.length){const vid='v:'+t.id;node(vid,'Vídeos · '+t.titulo,'resource',t.recursos.length+' grabaciones públicas de Johan Bedoya, clasificadas como material complementario.','derecho-videos.html#'+t.id,'Vídeos disponibles');edge(t.id,vid,'Recursos de estudio','concept')}}
   }
  }
  for(const [id,title,items] of research){const group='g:'+id;node(group,title,'group','Área del catálogo público.','biblioteca.html');edge(researchRoot,group,'Área de investigación');
