@@ -18,6 +18,9 @@ const research=[
 ['geometria','Curvas y superficies','matematicas-geometria-diferencial','Geometría diferencial y visualización.'],
 ['coaliciones','TGC · Poder de una coalición','economia-juegos','Decisión colectiva y coaliciones.']]],
 ['fis','Investigaciones físicas',[
+["vacio-modulado", "Transducción coherente del vacío modulado", "fisica-cuantica-abierta", "Modelo de un modo bosónico bombeado para separar estabilidad, activación correlacional y ocupación."],
+["vacuum-transduction", "The Hidden Anatomy of Vacuum Transduction", "fisica-cuantica-abierta", "Desarrollo teórico de la separación entre soporte estructural, correlaciones y respuesta de un canal paramétrico."],
+["gces", "GCES · Gravedad Cuántica Electicista de Síntesis", "fisica-cosmologia-problemas-abiertos-de-gravedad-cuantica", "Propuesta de primera generación que explora la relación entre escalas ultravioletas y geometría efectiva."],
 ['grafeno-angulo-magico','Grafeno de ángulo mágico','fisica-campos-materia-condensada','Interpretación conceptual de geometría y estados.'],
 ['secu-time','SECU-Time','fisica-cuantica','Interpretación conceptual de tiempos de transición.'],
 ['secu-jc','SECU–JC','fisica-cuantica-abierta','Sistemas cuánticos abiertos, observables y comparación de trayectorias.'],
@@ -26,6 +29,7 @@ const research=[
 ['ondas','Amplitud y frecuencia','fisica-oscilaciones','Ondas y parámetros de oscilación.'],
 ['observador','La información del observador','fisica-cuantica','Información, medición y observables.']]],
 ['sis','Sistemas y computación',[
+["secu-qcripto", "SECU-QCripto", "informatica-ingenieria", "Banco metodológico de pruebas sintéticas para distinguir el acierto de la fiabilidad y trazabilidad de una salida."],
 ['secu-tgc-operadores','Notación de operadores SECU/TGC','matematicas-logica','Gramática matemática de relaciones, transformación y coherencia.'],
 ['secu-tgc-formalizacion','Formalización matemática SECU/TGC','informatica-formal','Operadores, restricciones y arquitectura formal.'],
 ['avt-omega-lite','AVT–Ω Lite','informatica-formal','Verificación proporcional y responsabilidad.'],
@@ -54,6 +58,20 @@ const research=[
 ['negativos','Lo que no funcionó','filosofia-conocimiento','Resultados negativos y revisión de hipótesis.']]]
 ];
 const conceptual=[
+["fisica-cuantica-propagador-oscilador", "fisica-campos-integrales-de-camino", "Evaluación gaussiana de amplitudes de transición."],
+["fisica-cuantica-propagador-oscilador", "matematicas-lineal-determinantes", "El determinante de una matriz tridiagonal controla fluctuaciones."],
+["fisica-cuantica-propagador-oscilador", "matematicas-analisis-zeta-espectral", "Del determinante discreto al operador espectral."],
+["matematicas-analisis-zeta-espectral", "matematicas-lineal-valores-y-vectores-propios", "Espectro de un operador con condiciones de contorno."],
+["matematicas-analisis-zeta-espectral", "matematicas-analisis-series-y-funciones-analiticas", "Continuación analítica y dominio de convergencia."],
+["r:vacio-modulado", "r:vacuum-transduction", "Registros públicos distintos de una misma línea."],
+["r:vacuum-transduction", "fisica-cuantica-correlaciones-heisenberg", "Correlaciones cuánticas y observables."],
+["r:vacio-modulado", "r:secu-jc", "Modelos distintos de sistemas cuánticos abiertos."],
+["r:gces", "r:gravedad", "Líneas distintas interesadas en estructuras y geometría."],
+["r:gces", "r:causal", "Conexión temática con geometría emergente."],
+["r:secu-qcripto", "r:secu-agent-kernel", "Auditoría de resultados computacionales."],
+["r:secu-qcripto", "r:avt-omega-manual", "Distinción entre resultado y autorización."],
+["r:secu-qcripto", "r:antiloop", "Evaluación de trayectorias y ciclos."],
+
 ["fisica-cuantica-correlaciones-heisenberg", "fisica-cuantica-conmutadores-e-incertidumbre", "El orden de operadores depende de su conmutador."],
 ["fisica-cuantica-correlaciones-heisenberg", "fisica-cuantica-pozo-de-potencial-y-oscilador", "Correladores exactos del oscilador."],
 ["fisica-cuantica-correlaciones-heisenberg", "fisica-campos-integrales-de-camino", "Los correladores ordenados conectan el formalismo de operadores y el funcional."],

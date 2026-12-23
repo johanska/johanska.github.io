@@ -601,6 +601,12 @@
               "leccion": null
             },
             {
+              "id": "matematicas-analisis-zeta-espectral",
+              "titulo": "Regularización por función zeta",
+              "estado": "publicada",
+              "leccion": "aprender-zeta-espectral.html"
+            },
+            {
               "id": "matematicas-analisis-integracion-compleja-y-residuos",
               "titulo": "Integración compleja y residuos",
               "estado": "pendiente",
@@ -1754,6 +1760,12 @@
               "titulo": "Pozo de potencial y oscilador",
               "estado": "pendiente",
               "leccion": null
+            },
+            {
+              "id": "fisica-cuantica-propagador-oscilador",
+              "titulo": "El propagador del oscilador armónico",
+              "estado": "publicada",
+              "leccion": "aprender-propagador-oscilador.html"
             },
             {
               "id": "fisica-cuantica-espin-y-momento-angular",
